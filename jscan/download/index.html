@@ -111,21 +111,6 @@
     }
     h1 { font-size: 20px; margin-bottom: 0; }
     .subtitle { color: var(--ink-soft); font-size: 14px; margin-bottom: 10px; }
-    .status {
-      font-size: 14px;
-      color: var(--ink-soft);
-      background: var(--bg-muted);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 8px 12px;
-      margin-bottom: 10px;
-    }
-    .status-alert {
-      background: #fef2f2;
-      border-color: #fecaca;
-      color: var(--accent);
-      font-weight: 600;
-    }
     .buttons { display: flex; flex-direction: column; gap: 12px; }
     .store-button {
       display: flex;
@@ -158,8 +143,6 @@
     <img class="app-icon" src="/jscan/app_icon.jpg" alt="JScan" />
     <h1>日文菜單 / 藥妝商品翻譯</h1>
     <p class="subtitle">AI 拍照即時翻譯，日本旅遊必備</p>
-
-    <p class="status" id="status">請點下方按鈕下載 JScan。</p>
 
     <div class="buttons">
       <a class="store-button" id="btn-ios"
@@ -227,13 +210,7 @@
     if (seen) return;
     try { sessionStorage.setItem('jscan_redirected', '1'); } catch (e) {}
 
-    var status = document.getElementById('status');
-    try {
-      status.textContent =
-        '正在開啟 ' + (cfg.isAndroid ? 'Google Play' : 'App Store') + '…';
-    } catch (e) {}
-
-    // 頁面被換掉或跳去商店 App 時，下面的提示就不用出現了
+    // 頁面被換掉或跳去商店 App 時，下面就不記 redirect_blocked
     var left = false;
     function markLeft() { left = true; }
     window.addEventListener('pagehide', markLeft);
@@ -255,7 +232,7 @@
     setTimeout(go, 700);
 
     /* 第三步：轉址後 1.5 秒如果我們還在這一頁，代表被 webview 擋掉了。
-       改成明確請使用者點按鈕 —— 點擊是「使用者手勢」，webview 會放行。
+       只記錄事件（按鈕本來就在畫面上，不另外顯示提示）。
        同時把記號清掉，讓使用者重新整理時還能再試一次自動轉址。 */
     setTimeout(function () {
       /* 只看「載入之後頁面有沒有離開過」。
@@ -264,12 +241,6 @@
       if (left) return;
       track('redirect_blocked');
       try { sessionStorage.removeItem('jscan_redirected'); } catch (e) {}
-      try {
-        status.textContent = cfg.inApp
-          ? 'App 內建瀏覽器擋住了自動跳轉，請點下方按鈕下載 👇'
-          : '沒有自動開啟？請點下方按鈕下載 👇';
-        status.classList.add('status-alert');
-      } catch (e) {}
     }, 2200);
   })();
   </script>
