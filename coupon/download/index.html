@@ -51,9 +51,15 @@
                   '&referrer=' + encodeURIComponent(
                     'utm_source=' + tag + '&utm_medium=influencer&utm_campaign=coupon_ig');
 
+    // 跳法測試：只有下列標籤、且是 iPhone / iPad 時，自動跳轉改用 itms-appss 直接叫出 App Store。
+    // 按鈕仍用 https 網址，萬一被擋，使用者還能手動點。
+    var DIRECT_TAGS = ['tax_refund_1130'];
+    var useDirect = isIOS && DIRECT_TAGS.indexOf(tag) !== -1;
+    var autoAppleURL = useDirect ? appleURL.replace(/^https:/, 'itms-appss:') : appleURL;
+
     window.JSCAN = {
       // Android 進 Play，iOS 與電腦版都進 App Store
-      target: isAndroid ? playURL : appleURL,
+      target: isAndroid ? playURL : autoAppleURL,
       appleURL: appleURL,
       playURL: playURL,
       store: isAndroid ? 'google_play' : 'app_store',
