@@ -102,27 +102,29 @@
       line-height: 1.6;
       min-height: 100vh;
       display: flex;
-      align-items: center;
+      /* 靠上排列：IG Reels 會用半截視窗打開本頁，只看得到上面約一半，
+         垂直置中會把下載按鈕擠到畫面外。 */
+      align-items: flex-start;
       justify-content: center;
-      padding: 32px 20px;
+      padding: 12px 20px 32px;
     }
     .card { width: 100%; max-width: 420px; text-align: center; }
     .app-icon {
-      width: 96px; height: 96px;
-      border-radius: 22px;
-      box-shadow: 0 6px 20px rgba(0,0,0,.12);
-      margin-bottom: 20px;
+      width: 64px; height: 64px;
+      border-radius: 15px;
+      box-shadow: 0 4px 14px rgba(0,0,0,.12);
+      margin-bottom: 6px;
     }
-    h1 { font-size: 22px; margin-bottom: 8px; }
-    .subtitle { color: var(--ink-soft); font-size: 15px; margin-bottom: 28px; }
+    h1 { font-size: 20px; margin-bottom: 0; }
+    .subtitle { color: var(--ink-soft); font-size: 14px; margin-bottom: 10px; }
     .status {
       font-size: 14px;
       color: var(--ink-soft);
       background: var(--bg-muted);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 10px 14px;
-      margin-bottom: 20px;
+      padding: 8px 12px;
+      margin-bottom: 10px;
     }
     .status-alert {
       background: #fef2f2;
