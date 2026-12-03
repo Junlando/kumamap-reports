@@ -51,13 +51,9 @@
                   '&referrer=' + encodeURIComponent(
                     'utm_source=' + tag + '&utm_medium=influencer&utm_campaign=jscan_ig');
 
-    // 跳法測試：iPhone / iPad 的自動跳轉改用 itms-appss 直接叫出 App Store。
-    // 按鈕仍用 https 網址，萬一被擋，使用者還能手動點。
-    var autoAppleURL = isIOS ? appleURL.replace(/^https:/, 'itms-appss:') : appleURL;
-
     window.JSCAN = {
       // Android 進 Play，iOS 與電腦版都進 App Store
-      target: isAndroid ? playURL : autoAppleURL,
+      target: isAndroid ? playURL : appleURL,
       appleURL: appleURL,
       playURL: playURL,
       store: isAndroid ? 'google_play' : 'app_store',
