@@ -188,8 +188,9 @@
       if (cfg.appleURL) ios.href = cfg.appleURL;
       if (cfg.playURL) android.href = cfg.playURL;
 
-      ios.addEventListener('click', function () { track('store_button_click', { store: 'app_store' }); });
-      android.addEventListener('click', function () { track('store_button_click', { store: 'google_play' }); });
+      // transport_type: 'beacon'：按下去馬上離開頁面時，事件也盡量送得出去（不延遲跳轉）
+      ios.addEventListener('click', function () { track('store_button_click', { store: 'app_store', transport_type: 'beacon' }); });
+      android.addEventListener('click', function () { track('store_button_click', { store: 'google_play', transport_type: 'beacon' }); });
 
       var primary = cfg.isAndroid ? android : ios;
       var secondary = cfg.isAndroid ? ios : android;
