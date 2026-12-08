@@ -196,6 +196,10 @@
       primary.classList.remove('secondary');
       secondary.classList.add('secondary');
       document.querySelector('.buttons').prepend(primary);
+
+      // 手機只留對應商店的按鈕；電腦版或偵測不到平台時兩顆都留
+      if (cfg.isAndroid) ios.style.display = 'none';
+      else if (cfg.isIOS) android.style.display = 'none';
     } catch (e) {}
 
     /* 第二步：一律嘗試自動轉址。
