@@ -169,6 +169,8 @@
   (function () {
     var cfg = window.JSCAN || {};
     var gt = window.gtag || function () {};
+    // 診斷用狀態：離開頁面時一起回報
+    var S = { redirected: 0, tapped: 0, blocked: 0 };
 
     /* 每個事件都帶上 creator / store，
        之後在 GA4 就能照網紅、照商店拆開看。 */
@@ -189,8 +191,8 @@
       if (cfg.playURL) android.href = cfg.playURL;
 
       // transport_type: 'beacon'：按下去馬上離開頁面時，事件也盡量送得出去（不延遲跳轉）
-      ios.addEventListener('click', function () { track('store_button_click', { store: 'app_store', transport_type: 'beacon' }); });
-      android.addEventListener('click', function () { track('store_button_click', { store: 'google_play', transport_type: 'beacon' }); });
+      ios.addEventListener('click', function () { S.tapped = 1; track('store_button_click', { store: 'app_store', transport_type: 'beacon' }); });
+      android.addEventListener('click', function () { S.tapped = 1; track('store_button_click', { store: 'google_play', transport_type: 'beacon' }); });
 
       var primary = cfg.isAndroid ? android : ios;
       var secondary = cfg.isAndroid ? ios : android;
@@ -212,6 +214,39 @@
     // 使用者從商店按「上一頁」回來時不要再被彈走
     var seen = false;
     try { seen = sessionStorage.getItem('jscan_redirected') === '1'; } catch (e) {}
+
+    /* 診斷事件（只記錄，不影響跳轉）。每次載入都記，包含「重複載入」。
+       用來看：半截視窗（viewport_pct 小）有多少、重複載入（revisit=1，不會自動跳轉）有多少、
+       使用者多快離開頁面。transport_type: 'beacon' 讓事件在離開頁面時也盡量送得出去。 */
+    function ms() { try { return Math.round(performance.now()); } catch (e) { return -1; } }
+    function viewInfo() {
+      var ih = window.innerHeight || 0;
+      var sh = (window.screen && window.screen.height) || 0;
+      return { h: ih, sh: sh, pct: sh ? Math.round(ih / sh * 100) : -1, vis: document.visibilityState || '' };
+    }
+    try {
+      var vi = viewInfo();
+      track('landing_ready', {
+        transport_type: 'beacon', load_ms: ms(), revisit: seen ? 1 : 0,
+        viewport_h: vi.h, screen_h: vi.sh, viewport_pct: vi.pct, visibility: vi.vis
+      });
+    } catch (e) {}
+    try {
+      var leaveSent = false;
+      var sendLeave = function (reason) {
+        if (leaveSent) return;
+        leaveSent = true;
+        track('page_leave', {
+          transport_type: 'beacon', reason: reason, since_nav_ms: ms(), revisit: seen ? 1 : 0,
+          redirected: S.redirected, tapped: S.tapped, blocked: S.blocked, viewport_pct: viewInfo().pct
+        });
+      };
+      window.addEventListener('pagehide', function () { sendLeave('pagehide'); });
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') sendLeave('hidden');
+      });
+    } catch (e) {}
+
     if (seen) return;
     try { sessionStorage.setItem('jscan_redirected', '1'); } catch (e) {}
 
@@ -230,10 +265,11 @@
     function go() {
       if (jumped) return;
       jumped = true;
+      S.redirected = 1;
       // 用 replace 避免按「上一頁」時來回彈
       window.location.replace(cfg.target);
     }
-    track('store_redirect', { event_callback: go });
+    track('store_redirect', { event_callback: go, transport_type: 'beacon' });
     setTimeout(go, 700);
 
     /* 第三步：轉址後 1.5 秒如果我們還在這一頁，代表被 webview 擋掉了。
@@ -244,6 +280,7 @@
          不能直接判斷 visibilityState === 'hidden'：
          頁面在背景分頁載入時一開始就是 hidden，那不代表轉址成功。 */
       if (left) return;
+      S.blocked = 1;
       track('redirect_blocked');
       try { sessionStorage.removeItem('jscan_redirected'); } catch (e) {}
     }, 2200);
