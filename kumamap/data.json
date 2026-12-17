@@ -1,5 +1,57 @@
 [
   {
+    "latitude": 34.9996248,
+    "longitude": 132.2847313,
+    "description": "2026年12月17日午前10時半ごろ、江津市松川町の国道261号で成獣１頭。",
+    "prefecture": "shimanetottori",
+    "timestamp_second": 1797471000,
+    "reporter": "gov",
+    "incident_type": "unknown",
+    "street_address": "島根県江津市松川町市村",
+    "generated_description": "12月17日午前10時半頃、江津市松川町国道261号で成獣１頭が目撃された。",
+    "timestamp": "2026-12-17T10:30:00",
+    "created_at": "2026-12-17T06:10:29.352257"
+  },
+  {
+    "latitude": 36.753498,
+    "longitude": 138.216741,
+    "description": "17日午後2時40分国道を北から南へ横切る目撃情報あり",
+    "prefecture": "nagano",
+    "timestamp_second": 1797433200,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "長野県飯綱町黒川",
+    "generated_description": "12月17日午後2時40分頃、飯綱町黒川で成獣1頭が国道を横断。",
+    "timestamp": "2026-12-17T00:00:00",
+    "created_at": "2026-12-17T07:12:21.463341"
+  },
+  {
+    "latitude": 35.59054,
+    "longitude": 138.924756,
+    "description": "川茂地内　通行人が親子と思われるクマを目撃",
+    "prefecture": "yamanashi",
+    "timestamp_second": 1797420600,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "山梨県都留市川茂",
+    "generated_description": "12月16日20時30分頃、都留市川茂で親子と思われるクマ1頭が目撃された。",
+    "timestamp": "2026-12-16T20:30:00",
+    "created_at": "2026-12-17T07:12:29.426336"
+  },
+  {
+    "latitude": 38.23791869,
+    "longitude": 140.8179088,
+    "description": "年月日: 12月16日<br>latitude: 38.23791869<br>longitude: 140.8179088<br>時刻: 16:50<br>通し番号: 1503",
+    "prefecture": "miyagi",
+    "timestamp_second": 1797407400,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "宮城県仙台市佐保山",
+    "generated_description": "12/16 16:50仙台市佐保山でクマ1頭目撃。人や建物との距離は不明。",
+    "timestamp": "2026-12-16T16:50:00",
+    "created_at": "2026-12-17T02:03:05.996799"
+  },
+  {
     "latitude": 37.86275,
     "longitude": 140.097495,
     "description": "米沢市大字李山",
@@ -37,6 +89,32 @@
     "generated_description": "12月16日4時頃、長野市安茂里小市でクマ１頭が目撃された。山へ逃走。",
     "timestamp": "2026-12-16T00:00:00",
     "created_at": "2026-12-16T06:31:21.920652"
+  },
+  {
+    "latitude": 37.414125897,
+    "longitude": 140.362025481,
+    "description": "福島県郡山市並木 歩行中、河川敷を移動する2頭のクマと思われる動物（いずれも体長約1m前後）を目撃したもの",
+    "prefecture": "fukushima",
+    "timestamp_second": 1797344100,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "福島県郡山市並木",
+    "generated_description": "12月15日23時15分頃、郡山市並木で体長約1mのクマと思われる動物2頭が河川敷を移動しているのを目撃。",
+    "timestamp": "2026-12-15T23:15:00",
+    "created_at": "2026-12-17T07:12:03.442541"
+  },
+  {
+    "latitude": 37.40567983,
+    "longitude": 140.370555157,
+    "description": "福島県郡山市桃見台 目撃者が歩行中、クマと思われる動物（体長約1m）が藪の中へと入っていく姿を目撃したもの",
+    "prefecture": "fukushima",
+    "timestamp_second": 1797320580,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "福島県郡山市桃見台",
+    "generated_description": "12月15日16時43分頃、郡山市桃見台で体長約1mのクマが藪へ入るのを木が目撃。",
+    "timestamp": "2026-12-15T16:43:00",
+    "created_at": "2026-12-17T13:22:33.426500"
   },
   {
     "latitude": 34.14598300000006,
@@ -115,6 +193,19 @@
     "generated_description": "12月15日、足利市田中町で成獣のクマ1頭が住宅から約50mの距離で目撃されました。",
     "timestamp": "2026-12-15T00:00:00",
     "created_at": "2026-12-16T00:20:58.374365"
+  },
+  {
+    "latitude": 35.2133919,
+    "longitude": 138.6591406,
+    "description": "経度: 138.6591406<br>緯度: 35.2133919<br>日付: 2026/12/14<br>市町: 富士宮市<br>地名: 杉田<br>目撃時間: 20:10<br>目撃頭数: 1<br>備考:",
+    "prefecture": "shizuoka",
+    "timestamp_second": 1797246600,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "静岡県富士宮市杉田",
+    "generated_description": "12月14日20時10分頃、富士宮市杉田で成獣1頭を目撃。人や建物への接近はなし。",
+    "timestamp": "2026-12-14T20:10:00",
+    "created_at": "2026-12-17T08:13:58.572659"
   },
   {
     "latitude": 35.981422565,
@@ -219,6 +310,19 @@
     "generated_description": "12/14 9時18分頃、越生町麦原で成獣1頭を目撃。人や建物への被害なし。",
     "timestamp": "2026-12-14T09:18:45",
     "created_at": "2026-12-14T01:03:18.771227"
+  },
+  {
+    "latitude": 37.70941884,
+    "longitude": 140.35988496,
+    "description": "福島県福島市荒井地蔵原乙 車両運転中、市道上を横切るクマ1頭（体長約1m）を目撃したもの。",
+    "prefecture": "fukushima",
+    "timestamp_second": 1797202800,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "福島県福島市荒井",
+    "generated_description": "12月14日午前8時頃、福島市荒井で体長約1mのクマ1頭が市道上を横切るのを目撃。",
+    "timestamp": "2026-12-14T08:00:00",
+    "created_at": "2026-12-17T06:10:17.376015"
   },
   {
     "latitude": 38.2740106,
@@ -390,6 +494,19 @@
     "created_at": "2026-12-14T07:14:34.911009"
   },
   {
+    "latitude": 37.14789321,
+    "longitude": 140.22408458,
+    "description": "福島県白河市萱根日向内 車両運転中、道路に出てきたクマ1頭（体長約1m）を目撃したもの。クマは、車両後方へ去っていったもの。",
+    "prefecture": "fukushima",
+    "timestamp_second": 1797058200,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "福島県白河市萱根",
+    "generated_description": "12日15時50分頃、白河市萱根で体長約1mのクマ1頭が道路に出現。車両後方へ去った。",
+    "timestamp": "2026-12-12T15:50:00",
+    "created_at": "2026-12-17T06:10:17.376041"
+  },
+  {
     "latitude": 38.737665,
     "longitude": 139.851987,
     "description": "三川橋",
@@ -403,6 +520,19 @@
     "created_at": "2026-12-12T06:55:34.185890"
   },
   {
+    "latitude": 36.667223027,
+    "longitude": 137.408576328,
+    "description": "概要:クマと思われる動物を目撃",
+    "prefecture": "toyama",
+    "timestamp_second": 1797038400,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": null,
+    "generated_description": "12日10時20分頃、富山市でクマと思われる動物1頭が目撃された。",
+    "timestamp": "2026-12-12T10:20:00",
+    "created_at": "2026-12-17T10:17:17.397447"
+  },
+  {
     "latitude": 35.59249,
     "longitude": 135.901082,
     "description": "若狭町 気山（苧） 成獣1頭",
@@ -414,6 +544,19 @@
     "generated_description": "12日7時頃、若狭町気山で成獣1頭を目撃。民家から離れた場所。",
     "timestamp": "2026-12-12T07:00:00",
     "created_at": "2026-12-11T23:44:14.418277"
+  },
+  {
+    "latitude": 35.2562727,
+    "longitude": 138.61264,
+    "description": "経度: 138.61264<br>緯度: 35.2562727<br>日付: 2026/12/12<br>市町: 富士宮市<br>地名: 宮原<br>目撃時間: 2:47<br>目撃頭数: 1<br>備考:",
+    "prefecture": "shizuoka",
+    "timestamp_second": 1797011220,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "静岡県富士宮市宮原",
+    "generated_description": "12日午前2時47分頃、富士宮市宮原で成獣1頭を目撃。人や建物への接近なし。",
+    "timestamp": "2026-12-12T02:47:00",
+    "created_at": "2026-12-17T08:13:58.572652"
   },
   {
     "latitude": 36.748246,
@@ -702,6 +845,19 @@
     "created_at": "2026-12-10T09:43:42.852115"
   },
   {
+    "latitude": 37.432697995,
+    "longitude": 140.276585614,
+    "description": "福島県郡山市逢瀬町河内伏丑 河内埋立処分場で作業中、河内埋立処分場南側市道から西方の山林に走り去るクマ2頭（体長約1m×2）を目撃したもの。",
+    "prefecture": "fukushima",
+    "timestamp_second": 1796857200,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "福島県郡山市逢瀬町河内",
+    "generated_description": "12月10日午前8時頃、郡山市逢瀬町河内、埋立処分場南側市道から西の山林でクマ2頭（体長約1m）が目撃された。",
+    "timestamp": "2026-12-10T08:00:00",
+    "created_at": "2026-12-17T06:10:17.376054"
+  },
+  {
     "latitude": 39.07872486839713,
     "longitude": 140.49249887466434,
     "description": "デイサービスセンターコスモスの北側付近を、西から市道を横断し東側の山に逃げて行った。体長約50cm。民家まで約50ｍ。",
@@ -765,6 +921,19 @@
     "generated_description": "12月10日、板倉町海老瀬で成獣のクマ1頭が目撃された。民家から約100mの距離。",
     "timestamp": "2026-12-10T00:00:00",
     "created_at": "2026-12-10T09:43:37.011737"
+  },
+  {
+    "latitude": 35.1993657,
+    "longitude": 138.6121639,
+    "description": "経度: 138.6121639<br>緯度: 35.1993657<br>日付: 2026/12/9<br>市町: 富士宮市<br>地名: 星山<br>目撃時間: 8:02<br>目撃頭数: 1<br>備考:",
+    "prefecture": "shizuoka",
+    "timestamp_second": 1796770920,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "静岡県富士宮市星山",
+    "generated_description": "12月9日午前8時頃、富士宮市星山で成獣1頭が目撃された。人や建物との直接の接触はなかった。",
+    "timestamp": "2026-12-09T08:02:00",
+    "created_at": "2026-12-17T08:13:58.572645"
   },
   {
     "latitude": 38.187904,
@@ -882,6 +1051,19 @@
     "generated_description": "12月8日10時頃、福井県大野市清瀧で成獣1頭を目撃。人や建物には近づかず。",
     "timestamp": "2026-12-08T10:00:00",
     "created_at": "2026-12-08T05:19:27.855409"
+  },
+  {
+    "latitude": 37.337452774,
+    "longitude": 140.397260973,
+    "description": "福島県郡山市田村町山中団子田 狩猟中、鳥の鳴き声がした方向を見ると、黒っぽい動物1頭（体長不明）の一部を目撃したもの",
+    "prefecture": "fukushima",
+    "timestamp_second": 1796690160,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "福島県郡山市田村町山中",
+    "generated_description": "12月8日午前、郡山市田村町山中団子田で黒っぽいクマ1頭が目撃された。",
+    "timestamp": "2026-12-08T09:36:00",
+    "created_at": "2026-12-17T13:22:33.426533"
   },
   {
     "latitude": 35.917097,
@@ -1326,6 +1508,19 @@
     "created_at": "2026-12-05T05:20:47.678240"
   },
   {
+    "latitude": 35.80037141,
+    "longitude": 139.1020083,
+    "description": "奥多摩町　氷川",
+    "prefecture": "tokyo",
+    "timestamp_second": 1796436000,
+    "reporter": "gov",
+    "incident_type": "capture",
+    "street_address": "東京都奥多摩町氷川",
+    "generated_description": "12月5日11時頃、奥多摩町氷川で成獣1頭が建物の近くを歩いていた。",
+    "timestamp": "2026-12-05T11:00:00",
+    "created_at": "2026-12-17T10:19:08.725690"
+  },
+  {
     "latitude": 39.88660804417942,
     "longitude": 139.98750979400322,
     "description": "【投稿】車で帰宅中道路を横ぎったとおもいます。\r\n深夜1時半頃でもしかしたら別の生き物かもしれませんが歩きかたが猫ではなかったとおもいます。\r\n色は真っ黒でしたので確証はないですが",
@@ -1337,6 +1532,19 @@
     "generated_description": "12月5日10時19分頃、潟上市天王で黒いクマ（成獣か幼獣か不明、1頭）が道路を横切るのを目撃。",
     "timestamp": "2026-12-05T10:19:00",
     "created_at": "2026-12-06T01:54:28.725760"
+  },
+  {
+    "latitude": 35.79912009,
+    "longitude": 139.1054926,
+    "description": "奥多摩町　海沢",
+    "prefecture": "tokyo",
+    "timestamp_second": 1796421000,
+    "reporter": "gov",
+    "incident_type": "capture",
+    "street_address": "東京都奥多摩町海澤",
+    "generated_description": "12月5日6時50分頃、奥多摩町海沢で成獣のクマ1頭が捕獲された。",
+    "timestamp": "2026-12-05T06:50:00",
+    "created_at": "2026-12-17T10:19:08.725668"
   },
   {
     "latitude": 37.49052341,
@@ -1402,6 +1610,32 @@
     "generated_description": "12月5日長野で成獣1頭目撃。人家から約100m離れた場所で目撃された。",
     "timestamp": "2026-12-05T00:00:00",
     "created_at": "2026-12-07T04:38:43.576023"
+  },
+  {
+    "latitude": 35.2562384,
+    "longitude": 138.6113559,
+    "description": "経度: 138.6113559<br>緯度: 35.2562384<br>日付: 2026/12/4<br>市町: 富士宮市<br>地名: 外神東<br>目撃時間: 19:00<br>目撃頭数: 1<br>備考:",
+    "prefecture": "shizuoka",
+    "timestamp_second": 1796378400,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "静岡県富士宮市宮原",
+    "generated_description": "12月4日19時頃、富士宮市宮原で成獣1頭が目撃された。",
+    "timestamp": "2026-12-04T19:00:00",
+    "created_at": "2026-12-17T08:13:58.572632"
+  },
+  {
+    "latitude": 35.2197854,
+    "longitude": 138.6422063,
+    "description": "経度: 138.6422063<br>緯度: 35.2197854<br>日付: 2026/12/4<br>市町: 富士宮市<br>地名: 杉田<br>目撃時間: 18:50<br>目撃頭数: 1<br>備考:",
+    "prefecture": "shizuoka",
+    "timestamp_second": 1796377800,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "静岡県富士宮市小泉",
+    "generated_description": "12月4日18時50分頃、富士宮市小泉で成獣1頭を目撃。人や建物からの距離は不明。",
+    "timestamp": "2026-12-04T18:50:00",
+    "created_at": "2026-12-17T08:13:58.572639"
   },
   {
     "latitude": 38.784102,
@@ -2548,6 +2782,19 @@
     "created_at": "2026-12-01T07:44:56.471227"
   },
   {
+    "latitude": 35.2125158,
+    "longitude": 138.5452333,
+    "description": "経度: 138.5452333<br>緯度: 35.2125158<br>日付: 2026/11/30<br>市町: 富士宮市<br>地名: 長貫<br>目撃時間: 12:05<br>目撃頭数: 1<br>備考:",
+    "prefecture": "shizuoka",
+    "timestamp_second": 1796007900,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "静岡県富士宮市長貫",
+    "generated_description": "11/30 12:05頃、富士宮市長貫で成獣1頭を目撃。住宅地から約100mの山林に出没。",
+    "timestamp": "2026-11-30T12:05:00",
+    "created_at": "2026-12-17T08:13:58.572624"
+  },
+  {
     "latitude": 36.383454,
     "longitude": 136.527441,
     "description": "月読神社前の道路から南西山間部へ移動するクマ1頭を目撃",
@@ -2754,6 +3001,19 @@
     "generated_description": "11月29日18時50分頃、上野原市鶴島で成獣1頭が目撃されました。",
     "timestamp": "2026-11-29T18:50:00",
     "created_at": "2026-12-04T08:48:29.208637"
+  },
+  {
+    "latitude": 35.800694,
+    "longitude": 139.1171,
+    "description": "奥多摩町　海沢",
+    "prefecture": "tokyo",
+    "timestamp_second": 1795942800,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "東京都奥多摩町海澤",
+    "generated_description": "11月29日18時頃、奥多摩町海沢で成獣1頭が目撃された。建物から約50m離れていた。",
+    "timestamp": "2026-11-29T18:00:00",
+    "created_at": "2026-12-17T10:19:08.725702"
   },
   {
     "latitude": 39.56405896129764,
@@ -4004,6 +4264,19 @@
     "created_at": "2026-11-25T01:33:11.818580"
   },
   {
+    "latitude": 35.808429,
+    "longitude": 139.167786,
+    "description": "奥多摩町　梅沢",
+    "prefecture": "tokyo",
+    "timestamp_second": 1795496400,
+    "reporter": "gov",
+    "incident_type": "trace",
+    "street_address": "東京都奥多摩町梅澤",
+    "generated_description": "11月24日14時頃、奥多摩町梅沢でクマの痕跡が確認されました。",
+    "timestamp": "2026-11-24T14:00:00",
+    "created_at": "2026-12-17T10:19:08.725724"
+  },
+  {
     "latitude": 36.378897,
     "longitude": 139.095816,
     "description": "場所:前橋市天川大島町１丁目３６－１付近 出没状況・被害状況:家を出たところクマに襲われた。 クマの出没状況:単独 目撃された時間帯:朝（4時～9時）",
@@ -4119,6 +4392,19 @@
     "generated_description": "11月24日7時55分頃、奥多摩町大丹波でクマ1頭が捕獲された。",
     "timestamp": "2026-11-24T07:55:00",
     "created_at": "2026-11-27T06:02:35.148984"
+  },
+  {
+    "latitude": 35.808328,
+    "longitude": 139.100186,
+    "description": "奥多摩町　氷川",
+    "prefecture": "tokyo",
+    "timestamp_second": 1795473000,
+    "reporter": "gov",
+    "incident_type": "sighting",
+    "street_address": "東京都奥多摩町氷川",
+    "generated_description": "11月24日7時30分頃、奥多摩町氷川で成獣1頭が目撃された。住宅から約50m。",
+    "timestamp": "2026-11-24T07:30:00",
+    "created_at": "2026-12-17T10:19:08.725713"
   },
   {
     "latitude": 37.26136216,
@@ -4782,6 +5068,19 @@
     "generated_description": "2026年11月21日16時20分頃、滋賀県大津市栗原でクマ1頭が目撃された。",
     "timestamp": "2026-11-21T16:20:00",
     "created_at": "2026-11-21T11:11:02.343612"
+  },
+  {
+    "latitude": 35.82675,
+    "longitude": 139.2888611,
+    "description": "青梅市　富岡",
+    "prefecture": "tokyo",
+    "timestamp_second": 1795244400,
+    "reporter": "gov",
+    "incident_type": "trace",
+    "street_address": "東京都青梅市富岡",
+    "generated_description": "11月21日16時頃、青梅市富岡でクマの痕跡を確認。",
+    "timestamp": "2026-11-21T16:00:00",
+    "created_at": "2026-12-17T10:19:08.725731"
   },
   {
     "latitude": 34.107447000000036,
@@ -5965,291 +6264,5 @@
     "generated_description": "11/17 16:45 盛岡市下田でクマ1頭目撃。人や建物との距離・状況は不明。",
     "timestamp": "2026-11-17T16:45:00",
     "created_at": "2026-11-18T00:54:13.396027"
-  },
-  {
-    "latitude": 35.959684548,
-    "longitude": 139.036847949,
-    "description": "地名:秩父市荒川上田野地内（上田野郵便局より東に約２００ｍ付近） 出没状況の概要:通行人（車）が目撃 出没頭数:1 被害状況:人身・物損被害なし",
-    "prefecture": "saitama",
-    "timestamp_second": 1794889595,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "埼玉県秩父市荒川上田野",
-    "generated_description": "11月17日13時頃、秩父市荒川上田野で成獣1頭が目撃された。人や建物との距離は不明。",
-    "timestamp": "2026-11-17T13:26:35.663000",
-    "created_at": "2026-11-17T05:22:04.751551"
-  },
-  {
-    "latitude": 37.45165307,
-    "longitude": 140.661529835,
-    "description": "福島県田村市常葉町山根 車両運転中、道路を横断する熊１頭（体長約１ｍ）を目撃したもの。",
-    "prefecture": "fukushima",
-    "timestamp_second": 1794886800,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "福島県田村市常葉町山根",
-    "generated_description": "11月17日12時40分頃、福島県田村市常葉町山根で、体長約1mのクマ1頭が道路を横断するのを車両運転中に目撃。",
-    "timestamp": "2026-11-17T12:40:00",
-    "created_at": "2026-11-30T00:51:38.871640"
-  },
-  {
-    "latitude": 36.990350665777186,
-    "longitude": 138.21848343235973,
-    "description": "出没市町村:上越市 出没地区:中郷区藤沢 出没時の状況:国道１８号中郷大橋付近においてクマ１頭を目撃",
-    "prefecture": "niigata",
-    "timestamp_second": 1794882854,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": null,
-    "generated_description": "11月17日11時34分頃、上越市中郷区藤沢、国道18号中郷大橋付近でクマ1頭を目撃。",
-    "timestamp": "2026-11-17T11:34:14.955000",
-    "created_at": "2026-11-17T03:18:37.642321"
-  },
-  {
-    "latitude": 39.660015981084946,
-    "longitude": 140.14985740184787,
-    "description": "【投稿】足跡あり。数日前には同じ場所にもうひと回り大きな足跡があった。付近に実のついたままの柿の木が点在している。去年も熊の目撃があった場所なので実をとらないなら伐採してほしい。",
-    "prefecture": "akita",
-    "timestamp_second": 1794879660,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "秋田県秋田市御所野地蔵田",
-    "generated_description": "11月17日10時41分、秋田市御所野地蔵田でクマ1頭を目撃。民家から約100m。",
-    "timestamp": "2026-11-17T10:41:00",
-    "created_at": "2026-11-17T02:16:40.155971"
-  },
-  {
-    "latitude": 39.660015981085,
-    "longitude": 140.14985740185,
-    "description": "【投稿】足跡あり。数日前には同じ場所にもうひと回り大きな足跡があった。付近に実のついたままの柿の木が点在している。去年も熊の目撃があった場所なので実をとらないなら伐採してほしい。",
-    "prefecture": "akita",
-    "timestamp_second": 1794879660,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "秋田県秋田市御所野地蔵田",
-    "generated_description": "秋田市御所野地蔵田で11月17日10時41分頃、クマ1頭が目撃された。人や建物との距離は不明。",
-    "timestamp": "2026-11-17T10:41:00",
-    "created_at": "2026-11-17T04:20:08.960490"
-  },
-  {
-    "latitude": 35.54883,
-    "longitude": 135.476789,
-    "description": "高浜町 上瀬地区 成獣1頭",
-    "prefecture": "fukui",
-    "timestamp_second": 1794873900,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "福井県高浜町上瀬",
-    "generated_description": "11月17日午前9時5分頃、高浜町上瀬地区で成獣1頭を目撃。建物から約200メートル離れていた。",
-    "timestamp": "2026-11-17T09:05:00",
-    "created_at": "2026-11-17T01:15:16.291214"
-  },
-  {
-    "latitude": 36.628161803,
-    "longitude": 138.937358367,
-    "description": "場所:None 出没状況・被害状況:None クマの出没状況:単独 目撃された時間帯:夜（19時～4時）",
-    "prefecture": "gunma",
-    "timestamp_second": 1794872366,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "群馬県高山村中山",
-    "generated_description": "11月17日夜、高山村中山で成獣1頭を目撃。人や建物には近づかず。",
-    "timestamp": "2026-11-17T08:39:26.921000",
-    "created_at": "2026-11-17T00:13:06.613368"
-  },
-  {
-    "latitude": 35.549633,
-    "longitude": 135.477068,
-    "description": "高浜町 上瀬 成獣1頭",
-    "prefecture": "fukui",
-    "timestamp_second": 1794868800,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "福井県高浜町上瀬",
-    "generated_description": "11/17 07:40頃、高浜町上瀬で成獣1頭を目撃。人や建物からの距離は不明。",
-    "timestamp": "2026-11-17T07:40:00",
-    "created_at": "2026-11-17T00:13:16.860123"
-  },
-  {
-    "latitude": 35.453873,
-    "longitude": 135.706581,
-    "description": "小浜市 上中井 成獣1頭、幼獣1頭",
-    "prefecture": "fukui",
-    "timestamp_second": 1794861600,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "福井県小浜市中井",
-    "generated_description": "11月17日午前5時40分頃、小浜市中井で成獣1頭と幼獣1頭を目撃。",
-    "timestamp": "2026-11-17T05:40:00",
-    "created_at": "2026-11-16T23:11:34.978629"
-  },
-  {
-    "latitude": 44.73831508622478,
-    "longitude": 142.76768267154696,
-    "description": "No.55　風烈布目撃場所（R8.11.17）<br/>午後9時30分頃、風烈布コミセンから音標側に約400ｍ付近にて目撃。",
-    "prefecture": "hokkaido",
-    "timestamp_second": 1794841200,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "北海道枝幸町風烈布",
-    "generated_description": "11月17日夜、枝幸町風烈布でクマ1頭が目撃された。コミセンから約400mの地点。",
-    "timestamp": "2026-11-17T00:00:00",
-    "created_at": "2026-11-17T23:52:10.855150"
-  },
-  {
-    "latitude": 36.803859,
-    "longitude": 138.32067,
-    "description": "12:00、山際でクマ１頭の目撃",
-    "prefecture": "nagano",
-    "timestamp_second": 1794841200,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "長野県中野市永江",
-    "generated_description": "11月17日12時頃、長野県中野市永江の山際で成獣1頭が目撃されました。",
-    "timestamp": "2026-11-17T00:00:00",
-    "created_at": "2026-11-18T05:01:04.817142"
-  },
-  {
-    "latitude": 44.73831508622478,
-    "longitude": 142.76768267154696,
-    "description": "No.55　風烈布目撃場所（R8.11.17）<br/>午後9時10分頃、風烈布コミセンから音標側に約400ｍ付近にて目撃。",
-    "prefecture": "hokkaido",
-    "timestamp_second": 1794841200,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "北海道枝幸町風烈布",
-    "generated_description": "11月17日午後9時10分頃、枝幸町風烈布でクマ１頭が目撃された。コミセンから約400m離れた場所。",
-    "timestamp": "2026-11-17T00:00:00",
-    "created_at": "2026-11-18T23:31:52.277860"
-  },
-  {
-    "latitude": 41.60404193804527,
-    "longitude": 140.3050392866135,
-    "description": "道路上を歩いていた",
-    "prefecture": "hokkaido",
-    "timestamp_second": 1794841200,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "北海道知内町湯ノ里",
-    "generated_description": "11月17日未明、知内町湯ノ里の路上で成獣1頭のクマが目撃された。",
-    "timestamp": "2026-11-17T00:00:00",
-    "created_at": "2026-11-19T00:33:31.287272"
-  },
-  {
-    "latitude": 35.3025363,
-    "longitude": 138.568349,
-    "description": "経度: 138.568349<br>緯度: 35.3025363<br>日付: 2026/11/17<br>市町: 富士宮市<br>地名: 精進川<br>目撃時間: <br>目撃頭数: <br>備考: 痕跡確認",
-    "prefecture": "shizuoka",
-    "timestamp_second": 1794841200,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "静岡県富士宮市精進川",
-    "generated_description": "11月17日、富士宮市精進川でクマの痕跡確認。成獣か幼獣か、頭数は不明。",
-    "timestamp": "2026-11-17T00:00:00",
-    "created_at": "2026-11-20T04:20:17.088309"
-  },
-  {
-    "latitude": 36.055803,
-    "longitude": 136.505437,
-    "description": "勝山市 旭町１丁目 成獣1頭",
-    "prefecture": "fukui",
-    "timestamp_second": 1794837000,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "福井県勝山市旭町",
-    "generated_description": "11月16日22時50分頃、福井県勝山市旭町で成獣1頭が目撃されました。",
-    "timestamp": "2026-11-16T22:50:00",
-    "created_at": "2026-11-16T15:59:48.220761"
-  },
-  {
-    "latitude": 35.375582,
-    "longitude": 138.457357,
-    "description": "帯金地内　町道から川を渡り塩之沢交流公園へ行った",
-    "prefecture": "yamanashi",
-    "timestamp_second": 1794834000,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "山梨県身延町帯金",
-    "generated_description": "11月16日22時頃、山梨県身延町帯金でクマ1頭が町道から川を渡る状況で目撃されました。",
-    "timestamp": "2026-11-16T22:00:00",
-    "created_at": "2026-11-19T06:44:42.715883"
-  },
-  {
-    "latitude": 35.45389,
-    "longitude": 135.70656,
-    "description": "小浜市 上中井 成獣1頭",
-    "prefecture": "fukui",
-    "timestamp_second": 1794826200,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "福井県小浜市中井",
-    "generated_description": "11月16日19時50分頃、小浜市中井で成獣1頭を目撃。人や建物には近づいていない。",
-    "timestamp": "2026-11-16T19:50:00",
-    "created_at": "2026-11-16T12:54:30.561723"
-  },
-  {
-    "latitude": 36.093087,
-    "longitude": 136.507749,
-    "description": "勝山市 野向町深谷 成獣1頭",
-    "prefecture": "fukui",
-    "timestamp_second": 1794825000,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "福井県勝山市野向町深谷",
-    "generated_description": "11月16日19時30分頃、勝山市野向町深谷で成獣1頭を目撃。民家から約50m離れた場所。",
-    "timestamp": "2026-11-16T19:30:00",
-    "created_at": "2026-11-16T11:52:23.236982"
-  },
-  {
-    "latitude": 35.0735434,
-    "longitude": 138.2051504,
-    "description": "経度: 138.2051504<br>緯度: 35.0735434<br>日付: 2026/11/16<br>市町: 川根本町<br>地名: 東藤川<br>目撃時間: 19:30<br>目撃頭数: 1<br>備考:",
-    "prefecture": "shizuoka",
-    "timestamp_second": 1794825000,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "静岡県静岡市杉尾",
-    "generated_description": "11月16日19時30分頃、静岡県静岡市杉尾で成獣1頭が目撃された。",
-    "timestamp": "2026-11-16T19:30:00",
-    "created_at": "2026-12-01T08:46:33.531450"
-  },
-  {
-    "latitude": 34.14992100000006,
-    "longitude": 136.01393200000007,
-    "description": "上北山村 小橡 単独で行動 車で北向きに走行中に目撃。こちらを威嚇した後、左側の山の方へ逃げて行った。",
-    "prefecture": "nara",
-    "timestamp_second": 1794819600,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "奈良県上北山村小橡",
-    "generated_description": "11月16日18時頃、上北山村小橡で成獣1頭が目撃された。車に威嚇後、山へ逃走。",
-    "timestamp": "2026-11-16T18:00:00",
-    "created_at": "2026-11-17T01:14:59.521264"
-  },
-  {
-    "latitude": 38.26248783,
-    "longitude": 140.6601779,
-    "description": "年月日: 11月16日<br>latitude: 38.26248783<br>longitude: 140.6601779<br>通し番号: 1445<br>時刻: 17:30",
-    "prefecture": "miyagi",
-    "timestamp_second": 1794817800,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "宮城県仙台市秋保町長袋",
-    "generated_description": "11月16日17時30分頃、仙台市秋保町長袋でクマ１頭が目撃された。",
-    "timestamp": "2026-11-16T17:30:00",
-    "created_at": "2026-11-18T05:00:37.383400"
-  },
-  {
-    "latitude": 37.67604,
-    "longitude": 139.21546,
-    "description": "出没市町村:五泉市 出没地区:川内 出没時の状況:住民が事業所の敷地内から南方向へ移動する体長50cmのクマ1頭を目撃。",
-    "prefecture": "niigata",
-    "timestamp_second": 1794815350,
-    "reporter": "gov",
-    "incident_type": "sighting",
-    "street_address": "新潟県五泉市川内",
-    "generated_description": "11月16日16時49分、五泉市川内事業所敷地内から南へ体長約50cmのクマ1頭が移動。",
-    "timestamp": "2026-11-16T16:49:10.111000",
-    "created_at": "2026-11-16T08:46:41.014638"
   }
 ]
