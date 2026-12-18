@@ -96,7 +96,7 @@
     "description": "滿5,000日圓享免稅10%，再享93折",
     "discount": "最高可享",
     "type": "electronics",
-    "discountNumber": 85,
+    "discountNumber": 83,
     "discountUnit": "折",
     "imageName": "edion",
     "imageURL": "EDION.pdf",
@@ -563,17 +563,17 @@
   {
     "id": 37,
     "title": "Paris Miki巴黎三城",
-    "description": "滿5,500日圓享免稅10%，再享97折",
+    "description": "滿5,500日圓享免稅10%，再享95折",
     "discount": "最高可享",
     "type": "fashion",
-    "discountNumber": 87,
+    "discountNumber": 85,
     "discountUnit": "折",
     "imageName": "paris",
     "imageURL": "paris.pdf",
     "deadline": 1798691172,
     "link": "https://junlando.com/coupon/paris/",
-    "displayDiscount": "13% OFF",
-    "displayDescription": "滿額免稅10%，再享3%優惠"
+    "displayDiscount": "15% OFF",
+    "displayDescription": "滿額免稅10%，再享5%優惠"
   },
   {
     "id": 38,

@@ -94,9 +94,9 @@
   {
     "id": 8,
     "title": "EDION 에디온",
-    "description": "5,000엔 이상 구매 시 면세 10%, 다시 93% 할인",
+    "description": "5,000엔 이상 구매 시 면세 10% + 7% 추가 할인",
     "discount": "최대 혜택",
-    "discountNumber": 15,
+    "discountNumber": 17,
     "discountUnit": "할인",
     "imageName": "edion",
     "imageURL": "EDION-ko.jpg",
@@ -455,17 +455,17 @@
   {
     "id": 37,
     "title": "Paris Miki (파리 미키)",
-    "description": "5,500엔 이상 구매 시 면세 10% + 3% 할인",
+    "description": "5,500엔 이상 구매 시 면세 10% + 5% 할인",
     "discount": "최대 혜택",
-    "discountNumber": 13,
+    "discountNumber": 15,
     "discountUnit": "할인",
     "imageName": "paris",
     "imageURL": "paris-ko.jpg",
     "type": "fashion",
     "deadline": 1798646400,
     "link": "https://junlando.com/coupon/kr/paris",
-    "displayDiscount": "13% OFF",
-    "displayDescription": "면세 10% + 최대 3% 추가 할인"
+    "displayDiscount": "15% OFF",
+    "displayDescription": "면세 10% + 최대 5% 추가 할인"
   },
   {
     "id": 38,
