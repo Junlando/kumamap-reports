@@ -22,6 +22,7 @@
   <!-- Hreflang tags for language alternates -->
   <link rel="alternate" hreflang="zh-Hant" href="https://junlando.com/coupon/" />
   <link rel="alternate" hreflang="ko" href="https://junlando.com/coupon/kr/" />
+  <link rel="alternate" hreflang="en" href="https://junlando.com/coupon/en/" />
   <link rel="alternate" hreflang="x-default" href="https://junlando.com/coupon/" />
   <script type="application/ld+json">
 {
@@ -1682,7 +1683,7 @@
           <img src="drawables/net_icon.webp" alt="COUPON" />
         </div>
         <div class="mobile-download-buttons">
-          <span class="mobile-download-label">手機版下載</span>
+          <span class="mobile-download-label">모바일 앱 다운로드</span>
           <div style="display: flex; gap: 8px; align-items: center;">
             <a href="https://apps.apple.com/app/6449156306" 
                target="_blank" 
@@ -1766,7 +1767,7 @@
       <section class="coupon-list" id="coupon-list">
         <div class="empty-state">
           <div class="empty-state-icon">📋</div>
-          <div class="empty-state-text">載入中...</div>
+          <div class="empty-state-text">불러오는 중...</div>
         </div>
       </section>
 
@@ -1777,7 +1778,7 @@
             <source media="(min-width: 901px)" srcset="drawables/bottom_info_desktop.webp">
             <img
               src="drawables/bottom_info.webp"
-              alt="更多日本優惠券與APP資訊"
+              alt="최신 일본 쇼핑 쿠폰과 매장 지도를 제공하는 일본 쿠폰 앱"
               class="bottom-info-image"
               loading="lazy"
             />
@@ -1793,7 +1794,7 @@
               >
                 <img
                   src="/app_store_download.png"
-                  alt="App Store 下載"
+                  alt="App Store에서 다운로드"
                 />
               </a>
               <a
@@ -1804,7 +1805,7 @@
               >
                 <img
                   src="/google_play_downnload.png"
-                  alt="Google Play 下載"
+                  alt="Google Play에서 다운로드"
                 />
               </a>
             </div>
@@ -1824,7 +1825,7 @@
               >
                 <img
                   src="/google_play_downnload.png"
-                  alt="Google Play 下載"
+                  alt="Google Play에서 다운로드"
                 />
               </a>
               <a
@@ -1836,7 +1837,7 @@
               >
                 <img
                   src="/app_store_download.png"
-                  alt="App Store 下載"
+                  alt="App Store에서 다운로드"
                 />
               </a>
             </div>
@@ -1864,7 +1865,7 @@
           <div id="store-map"></div>
             <button class="refresh-button" id="refresh-map-btn" onclick="refreshMapMarkers()">현 지도에서 검색</button>
           <div class="map-status">
-            <span id="map-status-text">地圖載入中...</span>
+            <span id="map-status-text">지도를 불러오는 중...</span>
           </div>
         </div>
       </div>
@@ -1877,7 +1878,7 @@
             <li>돈키호테 (Don Quijote) 면세 10% + 7% 추가 할인</li>
             <li>빅카메라 (Bic Camera) 가전제품 10% 면세 + 7% 할인</li>
             <li>마츠모토 키요시 (Matsumoto Kiyoshi) 약국 10% 면세 + 최대 7% 할인</li>
-            <li>선드럭 (Sundrug), 다이코쿠 약국, 이온몰, 대丸백화점 면세 쿠폰 수록</li>
+            <li>선드럭 (Sundrug), 다이코쿠 약국, 이온몰, 다이마루 백화점 면세 쿠폰 수록</li>
           </ul>
         </section>
       </noscript>
@@ -1885,19 +1886,19 @@
 
     <aside class="sidebar">
       <div class="download-box">
-        <h3>下載 App</h3>
-        <p>隨時隨地獲取折扣，再也不用擔心錯過下載連結！</p>
+        <h3>앱 다운로드</h3>
+        <p>언제 어디서나 할인 혜택을 확인하세요. 다운로드 링크를 놓칠 걱정도 없습니다!</p>
         <a href="#" class="app-store-button" id="sidebar-app-store-link" target="_blank">App Store</a>
         <a href="https://play.google.com/store/apps/details?id=com.junlando.japancoupon" class="google-play-button" id="sidebar-google-play-link" target="_blank">Google Play</a>
         
         <div class="qr-code-section">
           <div class="qr-code-item">
-            <img src="drawables/ios_qrcode.png" alt="iOS 下載 QR Code" />
-            <span class="qr-label">iOS 下載</span>
+            <img src="drawables/ios_qrcode.png" alt="iOS 앱 다운로드 QR 코드" />
+            <span class="qr-label">iOS 다운로드</span>
           </div>
           <div class="qr-code-item">
-            <img src="drawables/android_qrcode.png" alt="Android 下載 QR Code" />
-            <span class="qr-label">Android 下載</span>
+            <img src="drawables/android_qrcode.png" alt="Android 앱 다운로드 QR 코드" />
+            <span class="qr-label">Android 다운로드</span>
           </div>
         </div>
       </div>
@@ -1977,7 +1978,7 @@
         document.getElementById('coupon-list').innerHTML = `
           <div class="empty-state">
             <div class="empty-state-icon">❌</div>
-            <div class="empty-state-text">載入失敗，請稍後再試</div>
+            <div class="empty-state-text">불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</div>
           </div>
         `;
       }
@@ -1985,12 +1986,12 @@
 
     // 格式化截止日期
     function formatDeadline(timestamp) {
-      if (!timestamp) return '無限期';
+      if (!timestamp) return '무기한';
       const date = new Date(timestamp * 1000);
       const year = date.getFullYear();
       const month = String(date.getMonth() + 1).padStart(2, '0');
       const day = String(date.getDate()).padStart(2, '0');
-      return `截止日期: ${year}/${month}/${day}`;
+      return `마감일: ${year}/${month}/${day}`;
     }
 
     // 獲取圖標路徑
@@ -2155,7 +2156,7 @@
         listEl.innerHTML = `
           <div class="empty-state">
             <div class="empty-state-icon">🔍</div>
-            <div class="empty-state-text">找不到符合條件的優惠券</div>
+            <div class="empty-state-text">조건에 맞는 쿠폰이 없습니다.</div>
           </div>
         `;
         return;
@@ -2375,6 +2376,51 @@
       return `store_icons/${fileName}`;
     }
 
+    // 地圖彈窗用的韓文品牌名（key 對應 markers.json 的 brand）；
+    // 分店名與地址保留原文，方便對照招牌與導航
+    const mapBrandNames = {
+      'matsumoto': '마츠모토 키요시',
+      'donki': '돈키호테',
+      'biccamera': '빅카메라',
+      'sundrug': '선드럭',
+      'daikoku': '다이코쿠 약국',
+      'sapporo': '삿포로 드럭스토어',
+      'sugi': 'SUGI약국',
+      'tsuruha': '츠루하 드럭스토어',
+      'cocokarafine': '코코카라 파인',
+      'kokumin': '코쿠민 약국',
+      'cosmos': '코스모스 약국',
+      'cosmetics': '코스메틱 & 메디컬 드럭스토어',
+      'ohga': '다이가 약국',
+      'new': '신세이도 약국',
+      'edion': '에디온',
+      'yamada': '야마다 덴키',
+      'laox': 'Laox',
+      'aoyama': '요후쿠노 아오야마',
+      'aoki': '아오키',
+      'orihica': '오리히카',
+      'paris': '파리 미키',
+      'briefing': '브리핑',
+      'alphen_tokyo': '알펜 그룹',
+      'victoria': '빅토리아',
+      'victoria-golf': '빅토리아 골프',
+      'l-breath': '엘브레스',
+      'snowpeak': '스노우 피크',
+      'jungle': '정글',
+      'aeon': '이온',
+      'daimaru': '다이마루 백화점',
+      'matsuzakaya': '마쓰자카야 백화점',
+      'sogo': '세이부/소고 백화점',
+      'keio': '게이오 백화점',
+      'tobu': '도부 백화점',
+      'odakyu': '오다큐 백화점',
+      'takeya': '다케야',
+      'lotte': '롯데면세점',
+      'duty_free': 'JAPAN DUTY FREE',
+      'ana': 'ANA DUTY FREE SHOP',
+      'fasola': '파소라 면세점'
+    };
+
     // 初始化地圖
     async function initMap() {
       if (storeMap) {
@@ -2389,7 +2435,7 @@
         return;
       }
 
-      statusEl.textContent = '正在載入地圖...';
+      statusEl.textContent = '지도를 불러오는 중...';
 
       // 獲取用戶位置
       const userLocation = await getUserLocation();
@@ -2413,7 +2459,7 @@
 
       userMarker = L.marker(userLocation, { icon: userIcon })
         .addTo(storeMap)
-        .bindPopup('您的位置');
+        .bindPopup('현재 위치');
 
       // 載入所有商家數據
       await loadAllMarkersData();
@@ -2464,7 +2510,7 @@
         console.error('載入商家數據失敗:', error);
         const statusEl = document.getElementById('map-status-text');
         if (statusEl) {
-          statusEl.textContent = '載入商家數據失敗，請稍後再試';
+          statusEl.textContent = '매장 정보를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.';
         }
       }
     }
@@ -2483,7 +2529,7 @@
 
       const statusEl = document.getElementById('map-status-text');
       if (statusEl) {
-        statusEl.textContent = '正在載入商家位置...';
+        statusEl.textContent = '매장 위치를 불러오는 중...';
       }
 
       // 清除現有標記（批量移除，提高性能）
@@ -2550,8 +2596,8 @@
               .addTo(storeMap)
               .bindPopup(`
                 <div style="min-width: 200px;">
-                  <strong>${markerData.display_name}</strong><br>
-                  <small>${markerData.addr || ''}</small>
+                  <strong>${mapBrandNames[markerData.brand] || markerData.display_name}</strong><br>
+                  <small>${markerData.display_name}${markerData.addr ? '<br>' + markerData.addr : ''}</small>
                 </div>
               `);
 
@@ -2569,7 +2615,7 @@
 
       if (statusEl) {
         const totalText = visibleMarkers.length >= 300 ? '300+' : visibleMarkers.length.toString();
-        statusEl.textContent = `已載入 ${totalText} 個商家位置（總共 ${allMarkersData.length} 個）`;
+        statusEl.textContent = `매장 ${totalText}곳 표시 중 (전체 ${allMarkersData.length}곳)`;
       }
 
       window.isRefreshingMarkers = false;
