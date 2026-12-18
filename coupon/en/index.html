@@ -741,8 +741,10 @@
       font-family: 'Barlow Condensed', 'Inter', 'Microsoft JhengHei', sans-serif;
     }
 
+    /* 英文窄體字看起來比中文小，字級比中文版大一點；
+       --fit 由 fitTicketText() 依卡片內容設定，文字太多會碰到底部虛線的卡片才縮回去 */
     .ticket-store-name {
-      font-size: calc(42 / 635 * 100cqw);
+      font-size: calc(47 / 635 * 100cqw * var(--fit, 1));
       font-weight: 700;
       line-height: 1.2;
       text-transform: uppercase; /* 英文店名轉大寫，視覺份量更接近原本設計；中文不受影響 */
@@ -757,12 +759,12 @@
 
     /* 店名字數特別多（例如三井集團），縮小字級讓兩行塞得下更多內容 */
     .ticket-store-name.is-very-long {
-      font-size: calc(30 / 635 * 100cqw);
+      font-size: calc(34 / 635 * 100cqw * var(--fit, 1));
     }
 
     /* ANA 有手動換行分成乾淨的兩行，字級可以比自動換行的三井大一點 */
     .ticket-store-name.is-two-line {
-      font-size: calc(37 / 635 * 100cqw);
+      font-size: calc(41 / 635 * 100cqw * var(--fit, 1));
     }
 
     .ticket-percent {
@@ -777,7 +779,7 @@
     }
 
     .ticket-desc {
-      font-size: calc(23 / 635 * 100cqw);
+      font-size: calc(27 / 635 * 100cqw * var(--fit, 1));
       color: #8a7568;
       line-height: 1.3;
     }
@@ -2395,6 +2397,36 @@
         card.addEventListener('click', () => {
           handleCouponClick(filteredCoupons[index]);
         });
+      });
+      fitTicketText(listEl);
+      // 上面量的時候英文字體（Barlow Condensed）可能還沒載完、用的是比較寬的替代字體，載完後再量一次
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => fitTicketText(listEl));
+      }
+    }
+
+    // 店名或說明比較長的卡片，文字會往下碰到底圖的虛線（約在卡片高度 90% 的位置）：
+    // 逐張檢查，超出的才把店名和說明一起等比例縮小，最多縮到 78%
+    function fitTicketText(root) {
+      root.querySelectorAll('.coupon-card').forEach(card => {
+        const box = card.querySelector('.ticket-text');
+        const name = card.querySelector('.ticket-store-name');
+        if (!box || !name) return;
+        card.style.removeProperty('--fit');
+        const cardRect = card.getBoundingClientRect();
+        if (!cardRect.height) return;
+        const tooBig = () => box.getBoundingClientRect().bottom - cardRect.top > cardRect.height * 0.875
+          || name.scrollHeight > name.clientHeight + 1;
+        for (let fit = 0.97; tooBig() && fit >= 0.78; fit -= 0.03) {
+          card.style.setProperty('--fit', fit.toFixed(2));
+        }
+      });
+    }
+    // 任何字體晚一點才載入完成時字寬會變，重新檢查一次
+    if (document.fonts && document.fonts.addEventListener) {
+      document.fonts.addEventListener('loadingdone', () => {
+        const listEl = document.getElementById('coupon-list');
+        if (listEl) fitTicketText(listEl);
       });
     }
 
