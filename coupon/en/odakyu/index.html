@@ -304,7 +304,9 @@
 
     <div class="coupon-container">
         <!-- 這張券本身就有英文，直接用中文版的圖 -->
-        <img src="../../coupon_images/odakyu.jpg" alt="Odakyu Department Store Shinjuku coupon – 6% OFF" class="coupon-img" />
+        <!-- 用 iOS App 那份（同一張券、解析度較高，條碼讀得到）；網站中文版的 odakyu.jpg 是它的縮小版 -->
+        <img src="../coupon_images/odakyu-en.jpg" alt="Odakyu Department Store Shinjuku coupon – 6% OFF" class="coupon-img"
+             onerror="this.onerror=null;this.src='../../coupon_images/odakyu.jpg';" />
     </div>
 
     <div class="coupon-container coupon-info">
