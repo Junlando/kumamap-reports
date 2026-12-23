@@ -1,0 +1,3124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- 越南文版：以英文版 ../en/index.html 為底。店卡底圖、地圖資料、drawables 都共用上一層，越南文專用的只有
+       coupon_vi.json、coupon_images/<店家>-vi.jpg、drawables/bottom_info*.webp -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VGPEQDL1RH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VGPEQDL1RH');
+  </script>
+  <!-- Favicon -->
+  <link rel="icon" href="/coupon/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/coupon/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/coupon/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/coupon/favicon/apple-touch-icon.png">
+
+  <title>Coupon Nhật Bản 2026: mã giảm giá &amp; miễn thuế khi mua sắm - Junlando</title>
+  <link rel="canonical" href="https://junlando.com/coupon/vi/" />
+  <!-- Hreflang tags for language alternates -->
+  <link rel="alternate" hreflang="zh-Hant" href="https://junlando.com/coupon/" />
+  <link rel="alternate" hreflang="ko" href="https://junlando.com/coupon/kr/" />
+  <link rel="alternate" hreflang="en" href="https://junlando.com/coupon/en/" />
+  <link rel="alternate" hreflang="th" href="https://junlando.com/coupon/th/" />
+  <link rel="alternate" hreflang="vi" href="https://junlando.com/coupon/vi/" />
+  <link rel="alternate" hreflang="x-default" href="https://junlando.com/coupon/" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Junlando Coupon Nhật Bản",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "TravelApplication",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "2090"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Coupon không thể thiếu khi mua sắm tại Nhật Bản năm 2026: nhà thuốc, điện máy, trung tâm thương mại và nhiều cửa hàng khác như BicCamera, Don Quijote, Matsumoto Kiyoshi, Daikoku Drug, Takeya – giảm thêm ngoài ưu đãi miễn thuế.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Junlando"
+  },
+  "installUrl": "https://apps.apple.com/app/6449156306"
+}
+  </script>
+  <meta
+    name="description"
+    content="Coupon mua sắm Nhật Bản miễn phí cho du khách năm 2026: giảm thêm tới 10% ngoài ưu đãi miễn thuế tại Don Quijote, BicCamera, Matsumoto Kiyoshi, Daikoku Drug và hơn 40 cửa hàng."
+  />
+  <!-- Google Fonts - 異步加載，不阻塞頁面渲染 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inria+Serif:wght@400;700&family=Barlow+Condensed:wght@600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inria+Serif:wght@400;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+  </noscript>
+  <!-- Leaflet CSS - 延遲加載（地圖不在首屏） -->
+  <link
+    rel="preload"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    as="style"
+    onload="this.onload=null;this.rel='stylesheet'"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+  </noscript>
+  <style>
+    :root {
+      --primary-color: #e53935;
+      --accent-color: #ff9800;
+      --background-color: #f5f5f5;
+      --coupon-color: #f44336;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Arial', 'Microsoft JhengHei', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff;
+    }
+
+    /* 標題區塊 - 根據 Figma Desktop 1200 設計（最新調整） */
+    .header-section {
+      background: transparent;
+      padding: 0;
+      height: 199px; /* 從 236px 改為 199px */
+      position: relative;
+      overflow: hidden; /* 改為 hidden 以容納背景圖 */
+      border-bottom: none;
+      box-shadow: none;
+    }
+
+    /* Desktop Header 背景圖 - 根據 Figma: x:-9, y:-184, width:1209, height:321 */
+    .header-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      width: 100%;
+      height: 136px; /* Header 高度 */
+      background-image: url('../drawables/header_bg_desktop.webp');
+      background-size: cover;
+      background-position: center top;
+      background-repeat: no-repeat;
+      z-index: 0;
+    }
+
+    .header-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+      height: 199px; /* 從 236px 改為 199px */
+      position: relative;
+      padding: 0;
+      z-index: 1;
+    }
+
+    .header-top-row {
+      display: none;
+    }
+
+    .mobile-download-buttons {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      align-items: flex-start;
+    }
+
+    .mobile-download-label {
+      display: none;
+      font-size: 13px;
+      color: #666;
+      font-weight: 500;
+      margin-bottom: 4px;
+      text-align: left;
+      align-self: flex-start;
+    }
+
+    /* 底部气泡提示框（手機版底部藍色下載 Banner） */
+    .mobile-download-banner {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(135deg, #0080FF 0%, #0066CC 100%);
+      color: white;
+      padding: 16px 20px;
+      box-shadow: 0 -4px 12px rgba(0,0,0,0.15);
+      z-index: 1000;
+      transform: translateY(100%);
+      opacity: 0;
+      transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+      pointer-events: none;
+    }
+
+    .mobile-download-banner.show {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-download-banner.hide {
+      transform: translateY(100%);
+      opacity: 0;
+    }
+
+    @keyframes slideUp {
+      from {
+        transform: translateY(100%);
+      }
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideDown {
+      from {
+        transform: translateY(0);
+      }
+      to {
+        transform: translateY(100%);
+      }
+    }
+
+    .banner-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .banner-text {
+      flex: 1;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .banner-button {
+      background: white;
+      color: #0080FF;
+      padding: 12px 24px;
+      border-radius: 20px;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 16px;
+      white-space: nowrap;
+      transition: transform 0.2s;
+    }
+
+    .banner-button:hover {
+      transform: scale(1.05);
+    }
+
+    .mobile-download-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: #fff;
+      border: 1px solid #ddd;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .mobile-download-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .mobile-download-btn img {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+    }
+
+    /* Logo - 根據 Figma Desktop 1200（最新調整）: x:29, y:24, 90x90px */
+    .logo-box {
+      position: absolute;
+      left: 29px;
+      top: 24px; /* 從 34px 改為 24px */
+      width: 90px; /* 從 100px 改為 90px */
+      height: 90px; /* 從 100px 改為 90px */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #d9d9d9;
+    }
+
+    .logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    /* 標題 "日本優惠券" - Figma（最新調整）: x:190, y:21, 40px, Bold */
+    .main-title {
+      position: absolute;
+      left: 190px; /* 從 192px 改為 190px */
+      top: 21px;
+    }
+
+    .main-title h1 {
+      font-size: 40px; /* 從 50px 改為 40px */
+      font-weight: 700;
+      color: #422826;
+      margin: 0;
+      line-height: 48px; /* 從 61px 改為 48px */
+      font-family: 'Inter', 'Arial', 'Microsoft JhengHei', sans-serif;
+    }
+
+    /* 品牌 "JUNLANDO" - 改為 div 以優化 SEO（保留唯一的 h2 給關鍵字） */
+    .brand-subname {
+      position: absolute;
+      left: 4px; /* 相較於 title 右移 2px */
+      top: 69px; /* 90 - 21 = 69 */
+      font-size: 20px; /* 從 24px 改為 20px */
+      font-weight: 500;
+      color: #422826;
+      margin: 0;
+      line-height: 24px; /* 從 29px 改為 24px */
+      font-family: 'Inter', 'Arial', 'Microsoft JhengHei', sans-serif;
+    }
+
+    .mobile-title {
+      display: none;
+    }
+
+    /* 桌面版顯示 subtitle - Figma（最新調整） */
+    .header-subtitle-section {
+      display: block !important;
+      position: absolute;
+      left: 353px; /* 從 266px 改為 353px */
+      top: 157px;
+      z-index: 5;
+      width: 494px; /* 從 669px 改為 494px */
+      height: 29px; /* 從 58px 改為 29px */
+    }
+
+    .header-subtitle-section .subtitle-title {
+      font-size: 24px;
+      font-weight: 400; /* 從 500 改為 400 (Regular) */
+      color: #605353;
+      line-height: 29px; /* 根據 Figma line-height: 29.045px */
+      font-family: 'Inter', 'Arial', 'Microsoft JhengHei', sans-serif;
+      margin: 0;
+      padding: 0;
+      display: block;
+      width: 494px; /* 從 669px 改為 494px */
+      height: 29px; /* 從 58px 改為 29px */
+      text-align: center; /* 居中对齐 */
+      border: none;
+      box-shadow: none;
+      white-space: pre-line; /* 保留換行符，允許自動換行 */
+      word-wrap: break-word; /* 允許長單詞換行 */
+      overflow-wrap: break-word; /* 現代瀏覽器的換行屬性 */
+    }
+
+    .header-subtitle-section .subtitle-description {
+      display: none; /* 合併後隱藏 description */
+    }
+
+    /* 桌面版下載按鈕 - Figma（最新調整）: Google Play x:762, y:38, 187x62px, App Store x:974, y:38, 187x62px */
+    .desktop-download-section {
+      position: absolute;
+      right: 39px; /* 1200 - 974 - 187 = 39（從 34px 改為 39px） */
+      top: 38px; /* 從 52px 改為 38px */
+      display: block !important;
+      z-index: 10;
+    }
+
+    /* 桌面版隱藏手機版下載按鈕 */
+    .desktop-download-section.mobile-download-section {
+      display: none !important;
+    }
+
+    .download-box-wrapper {
+      display: flex;
+      gap: 25px; /* 974 - 762 - 187 = 25 */
+      align-items: center;
+    }
+
+    .download-icon-btn {
+      width: 187px;
+      height: 62px;
+      display: block;
+      text-decoration: none;
+    }
+
+    .download-icon-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .download-label {
+      display: none; /* 桌面版使用圖標按鈕，不需要文字 */
+    }
+
+    .mobile-logo {
+      display: none;
+    }
+
+    .brand-name {
+      display: none;
+    }
+
+    /* 桌面版主導航 - 根據 Figma Desktop 1200 設計 */
+    .main-nav {
+      background-color: #fff;
+      height: 47px;
+      display: flex;
+      align-items: center;
+      padding: 0;
+      margin-bottom: 0;
+      position: relative;
+    }
+
+    .main-nav ul {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      gap: 0;
+      justify-content: flex-start;
+      width: 100%;
+      position: relative;
+      padding-left: 119px; /* 第一個按鈕距離左邊 119px */
+    }
+
+    .main-nav li {
+      padding: 0;
+      height: 39px;
+      width: 401px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inria Serif', 'Arial', 'Microsoft JhengHei', serif;
+      font-size: 18px;
+      font-weight: 400;
+      border: 1px solid #e75e51;
+      transition: all 0.2s;
+      cursor: pointer;
+      box-sizing: border-box;
+      line-height: 22px;
+    }
+
+    /* 第二個按鈕位置 - Figma: x:678, 所以 margin-left: 678 - 119 - 401 = 158px */
+    .main-nav li:nth-child(2) {
+      margin-left: 158px;
+    }
+
+    .main-nav li.active {
+      background-color: #e75e51;
+      color: #ffffff !important;
+      font-weight: 700;
+      border: 1px solid #e75e51;
+    }
+
+    .main-nav li:not(.active) {
+      background-color: #ffffff;
+      color: #e75e51;
+      border: 1px solid #e75e51;
+      font-weight: 400;
+    }
+
+    .main-nav li:hover {
+      opacity: 0.9;
+    }
+
+    /* 手機版 Navigation - Figma: 高度73px, 按鈕171x37, 圓角10 */
+    @media (max-width: 900px) {
+      .main-nav {
+        height: 73px;
+        display: flex;
+        align-items: center;
+        padding: 0 16px;
+      }
+
+      .main-nav ul {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 0; /* 覆蓋桌面版的 padding-left */
+        display: flex;
+        gap: 16px;
+        justify-content: flex-start;
+      }
+
+      .main-nav li {
+        padding: 0;
+        height: 37px;
+        min-width: 171px;
+        width: auto; /* 覆蓋桌面版的固定寬度 */
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Inria Serif', 'Arial', 'Microsoft JhengHei', serif;
+        font-size: 16px;
+        font-weight: 400;
+        border: 1px solid #e75e51;
+        transition: all 0.2s;
+      }
+
+      .main-nav li:nth-child(2) {
+        margin-left: 0; /* 覆蓋桌面版的 margin-left */
+      }
+
+      .main-nav li.active {
+        background-color: #e75e51;
+        color: #ffffff !important;
+        font-weight: 700;
+        border: 1px solid #e75e51;
+        border-bottom: none;
+      }
+
+      .main-nav li:not(.active) {
+        background-color: #ffffff;
+        color: #e75e51;
+        border-bottom: 1px solid #e75e51;
+      }
+
+      .main-nav li:hover {
+        color: #e75e51;
+      }
+    }
+
+    /* 主內容區塊 (Flex) */
+    .container {
+      max-width: 1352px;
+      margin: 20px auto;
+      display: flex;
+      gap: 20px;
+      padding: 0 20px;
+    }
+
+    .main-content {
+      flex-grow: 1;
+      width: 100%; /* 桌面版移除 sidebar 後，main-content 佔滿寬度 */
+    }
+
+    .sidebar {
+      display: none; /* 桌面版移除 sidebar */
+    }
+
+    /* 篩選器 - 根據 Figma Desktop 1200 設計（最新改版：高度 132px） */
+    .filter-bar {
+      background-color: transparent;
+      padding: 0;
+      margin: 0;
+      margin-bottom: 0;
+      border-radius: 0;
+      border: none;
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      height: 132px;
+    }
+
+    /* #e75e51 背景覆蓋全寬，只到 search bar 區域 (78px) */
+    .filter-bar::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      width: 100%;
+      height: 78px; /* 從 88px 改為 78px */
+      background-color: #e75e51;
+      z-index: 0;
+    }
+
+    /* Search bar 在上方 - Figma: x:41, y:276 (相對於 filter y:257, 所以是 y:19), 871x40px (input), x:912, y:276, 246x40px (button) */
+    .search-container {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      gap: 0;
+      margin: 19px auto 0; /* y:276 - y:257 = 19px */
+      width: 100%;
+      max-width: 1352px;
+      padding: 0 41px; /* 根據 Figma: x:41 */
+      box-sizing: border-box;
+    }
+
+    .search-container input {
+      width: 871px; /* 根據 Figma */
+      height: 40px; /* 根據 Figma */
+      font-size: 16px;
+      padding: 0 35px; /* x:76 - x:41 = 35px */
+      border: none;
+      border-radius: 10px 0 0 10px; /* 左上左下 10px 圓角 */
+      background: #ffffff;
+      color: #333;
+      box-sizing: border-box;
+      line-height: 19px; /* 根據 Figma line-height: 19.36px */
+    }
+
+    .search-container input::placeholder {
+      color: #b3b3b3;
+      font-size: 16px; /* 從 20px 改為 16px */
+      font-weight: 400;
+    }
+
+    .search-container button {
+      width: 246px;
+      height: 40px;
+      background-color: #ffa94d;
+      color: #ffffff;
+      border: none;
+      border-radius: 0 10px 10px 0; /* 右上右下 10px 圓角 */
+      font-size: 16px;
+      font-weight: 700;
+      padding: 0;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background-color 0.2s;
+      line-height: 19px; /* 根據 Figma line-height: 19.36px */
+    }
+
+    .search-container button:hover {
+      background-color: #ff9800;
+    }
+
+    /* Category tabs 在下方 - Figma: y:335 (相對於 filter y:257, 所以是 78px), height: 44px, 20px font, Category Tab - ALL bg x:-2 */
+    .category-tabs {
+      position: absolute;
+      top: 78px; /* y:335 - y:257 = 78px */
+      left: 0;
+      right: 0;
+      z-index: 1;
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 0;
+      margin: 0 auto;
+      padding: 0;
+      width: 100%;
+      max-width: 1352px;
+      box-sizing: border-box;
+      justify-content: flex-start; /* 置左對齊 */
+      padding-left: 0; /* Category Tab - ALL bg x:-2，從左邊開始 */
+    }
+
+    .category-tab {
+      height: 44px; /* 從 56px 改為 44px */
+      min-width: auto;
+      width: auto;
+      padding: 0;
+      white-space: nowrap;
+      font-size: 20px; /* 從 25px 改為 20px */
+      font-weight: 400;
+      font-family: 'Inter', 'Arial', 'Microsoft JhengHei', sans-serif;
+      border: 1px solid #e75e51;
+      border-radius: 0;
+      background: #ffebed;
+      color: #e75e51;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+      margin-right: 0;
+      box-sizing: border-box;
+      line-height: 24px; /* 根據 Figma line-height: 24.2px */
+    }
+
+    /* 所有 category tab 統一寬度 - 根據 Figma 設計，每個都是 156px */
+    .category-tab {
+      width: 156px;
+    }
+
+    .category-tab.active {
+      background-color: #e75e51;
+      color: #ffffff;
+      border: 1px solid #e75e51;
+    }
+
+    .category-tab:not(.active) {
+      background-color: #ffebed;
+      color: #e75e51;
+      border: 1px solid #e75e51;
+    }
+
+    .category-tab:hover {
+      opacity: 0.9;
+    }
+
+    /* 優惠券卡片 - 根據 Figma Desktop 1200 設計，使用網格布局 */
+    .coupon-list {
+      display: grid;
+      grid-template-columns: repeat(4, 300px); /* 從 241px 改為 270px */
+      gap: 30px 20px; /* 上下距離保持 30px，左右距離從 47px 改為 30px */
+      padding: 20px 46px 0; /* 增加上方 padding 從 0 改為 40px，增加與 filter 的距離 */
+      max-width: 1200px;
+      margin: 0 auto;
+      justify-content: center; /* 從 start 改為 center，讓整個區域居中 */
+      min-height: 170px; /* 預留一張卡片的高度（300px 寬度對應約 168.5px 高度），避免內容載入時跳動 */
+    }
+
+    .coupon-card {
+      width: 300px; /* 從 241px 改為 270px */
+      height: auto; /* 從 135px 改為 150px */
+      background-color: #fff;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      position: relative;
+    }
+
+    /* 優惠券底圖：滿版鋪底，文字疊在上面的色塊裡 */
+    .ticket-bg-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      /* 強制維持原始比例 476:267 (約 1.78:1)，避免圖片載入時跳動 */
+      aspect-ratio: 476 / 267;
+      background-color: #f5f5f5; /* 圖片載入前顯示淺灰色塊 */
+    }
+
+    /* 版型座標來自 Canva 原始設計稿（畫布 635 x 355.6px），
+       換算成 % 位置 + container query 字級，讓卡片不管顯示多大都跟設計稿等比例對齊 */
+    .coupon-card {
+      aspect-ratio: 635 / 355.6;
+      container-type: inline-size;
+    }
+
+    /* 文字區改用由上往下排列（flex），店名變兩行時折扣/說明會自動往下推，不會疊在一起 */
+    .ticket-text {
+      position: absolute;
+      left: 48.19%;   /* X: 306 / 635 */
+      top: 18%;       /* 比原本 Canva 座標(23.29%)再往上移一點，讓兩行說明文字不會頂到下面的虛線框 */
+      width: 49.62%;  /* W: 315.1 / 635 */
+      display: flex;
+      flex-direction: column;
+      gap: calc(4 / 635 * 100cqw);
+    }
+
+    .ticket-store-name,
+    .ticket-percent,
+    .ticket-desc {
+      color: #5c3d2e;
+      box-sizing: border-box;
+      /* Barlow Condensed 是 Canva 原始設計稿用的字體，窄體比較省寬度；
+         它沒有中文字，中文會自動 fallback 到 Microsoft JhengHei */
+      font-family: 'Barlow Condensed', 'Inter', 'Microsoft JhengHei', sans-serif;
+    }
+
+    /* 窄體字看起來比中文小，字級比中文版大一點；
+       --fit 由 fitTicketText() 依卡片內容設定，文字太多會碰到底部虛線的卡片才縮回去 */
+    .ticket-store-name {
+      font-size: calc(47 / 635 * 100cqw * var(--fit, 1));
+      font-weight: 700;
+      line-height: 1.2;
+      text-transform: uppercase; /* 英文店名轉大寫，視覺份量更接近原本設計；中文不受影響 */
+      /* displayTitle 裡的手動換行（\n）要顯示出來 */
+      white-space: pre-line;
+      /* 店名太長最多顯示兩行，超過的部分用「...」截斷；完整店名還是在 DOM 裡（Google 讀得到） */
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* 店名字數特別多（例如三井集團），縮小字級讓兩行塞得下更多內容 */
+    .ticket-store-name.is-very-long {
+      font-size: calc(34 / 635 * 100cqw * var(--fit, 1));
+    }
+
+    /* ANA 有手動換行分成乾淨的兩行，字級可以比自動換行的三井大一點 */
+    .ticket-store-name.is-two-line {
+      font-size: calc(41 / 635 * 100cqw * var(--fit, 1));
+    }
+
+    .ticket-percent {
+      font-size: calc(80 / 635 * 100cqw);
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    /* 「2000円 OFF」這種字數比「17% OFF」多的折扣文案，縮小字級避免換行疊到說明文字 */
+    .ticket-percent.is-long {
+      font-size: calc(56 / 635 * 100cqw);
+    }
+
+    .ticket-desc {
+      font-size: calc(27 / 635 * 100cqw * var(--fit, 1));
+      color: #8a7568;
+      line-height: 1.3;
+    }
+
+    .coupon-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .coupon-card-inner {
+      background: rgba(255, 255, 255, 0.95);
+    }
+
+    .coupon-header {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      border-bottom: 1px dashed #eee;
+      background: #ffe5e5;
+    }
+
+    .coupon-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      margin-right: 10px;
+      object-fit: contain;
+      background: white;
+      padding: 4px;
+    }
+
+    .coupon-title {
+      font-weight: 700;
+      font-size: 20px;
+      flex: 1;
+    }
+
+    .coupon-status {
+      margin-left: auto;
+      background-color: #0080FF;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-size: 0.8em;
+      color: white;
+      font-weight: bold;
+    }
+
+    .coupon-details {
+      padding: 15px;
+      display: flex;
+      align-items: center;
+    }
+
+    .discount-badge {
+      background-color: var(--coupon-color);
+      color: white;
+      font-size: 2em;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 5px;
+      margin-right: 15px;
+      min-width: 80px;
+      text-align: center;
+    }
+
+    .coupon-info {
+      font-size: 0.9em;
+      color: #555;
+      flex: 1;
+    }
+
+    .coupon-info strong {
+      color: var(--coupon-color);
+    }
+
+    .coupon-info small {
+      display: block;
+      color: #999;
+      margin-top: 3px;
+    }
+
+    /* 側邊下載欄 */
+    .download-box {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .download-box h3 {
+      margin-top: 0;
+      font-size: 1.2em;
+    }
+
+    .download-box p {
+      font-size: 0.9em;
+      margin-bottom: 20px;
+    }
+
+    .app-store-button, .google-play-button {
+      display: block;
+      background-color: white;
+      color: var(--primary-color);
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: transform 0.2s;
+    }
+
+    .app-store-button:hover, .google-play-button:hover {
+      transform: scale(1.05);
+    }
+
+    .qr-code-section {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+      gap: 10px;
+    }
+
+    .qr-code-item {
+      text-align: center;
+    }
+
+    .qr-code-section img {
+      width: 100px;
+      height: 100px;
+      background-color: white;
+      border: 1px solid #fff;
+      border-radius: 5px;
+      padding: 8px;
+    }
+
+    .qr-label {
+      display: block;
+      font-size: 0.8em;
+      margin-top: 5px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: #999;
+    }
+
+    .empty-state-icon {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+
+    .empty-state-text {
+      font-size: 16px;
+    }
+
+    /* 地圖相關樣式 */
+    .map-container {
+      display: none;
+      width: 100%;
+      height: 600px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .map-container.active {
+      display: block;
+    }
+
+    #store-map {
+      width: 100%;
+      height: 100%;
+      border-radius: 5px;
+    }
+
+    .refresh-button {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 1000;
+      background-color: var(--primary-color);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 14px;
+      transition: all 0.2s;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .refresh-button:hover {
+      background-color: #c62828;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .refresh-button:active {
+      transform: scale(0.95);
+    }
+
+    .map-status {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 10px;
+      background: rgba(245, 245, 245, 0.95);
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+      color: #666;
+    }
+
+    .coupon-content {
+      display: block;
+    }
+
+    .coupon-content.hidden {
+      display: none;
+    }
+
+    /* ===== 退稅新制分頁 ===== */
+    .tf-wrap { max-width: 900px; margin: 0 auto; padding: 8px 0 40px; display: flex; flex-direction: column; gap: 20px; color: #422826; }
+    .tf-hero { background: linear-gradient(135deg, #FFF1EE 0%, #FFE3DE 100%); border-radius: 20px; padding: 28px 24px; }
+    .tf-badge { display: inline-block; background: #FF7E70; color: #fff; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 999px; }
+    .tf-h1 { font-size: 28px; margin: 12px 0 6px; color: #422826; }
+    .tf-hero p { margin: 0; font-size: 15px; color: #6b5250; line-height: 1.6; }
+    .tf-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .tf-jump a { background: #fff; color: #D9564A; font-size: 14px; font-weight: 600; padding: 6px 14px; border-radius: 999px; text-decoration: none; border: 1px solid #f6cfc9; }
+    .tf-card { background: #fff; border: 1px solid #f0e2df; border-radius: 20px; padding: 24px; scroll-margin-top: 80px; }
+    .tf-h2 { font-size: 21px; margin: 0 0 4px; color: #422826; }
+    .tf-h3 { font-size: 16px; margin: 22px 0 10px; color: #422826; }
+    .tf-sub { font-size: 14px; color: #8a6f6c; margin: 4px 0 12px; line-height: 1.6; }
+    .tf-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+    .tf-step { display: flex; gap: 10px; align-items: flex-start; background: #FBF7F6; border-radius: 14px; padding: 14px; }
+    .tf-step-no { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--tint); color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+    .tf-step-title, .tf-tile-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+    .tf-step-detail, .tf-tile-detail, .tf-li-detail { font-size: 14px; line-height: 1.6; color: #6b5250; }
+    .tf-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+    .tf-tile { border-radius: 14px; padding: 14px; background: #FBF7F6; border-top: 4px solid var(--tint); }
+    .tf-tile-title { color: var(--tint); }
+    .tf-notice { margin-top: 12px; border-radius: 14px; padding: 14px; font-size: 14px; line-height: 1.6; color: #5a4442; border-left: 4px solid var(--tint); background: #FFF8EC; }
+    .tf-notice strong { display: block; color: var(--tint); margin-bottom: 4px; font-size: 15px; }
+    .tf-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+    .tf-list > li { background: #FBF7F6; border-radius: 12px; padding: 12px 14px; font-size: 15px; line-height: 1.5; }
+    .tf-sub.tf-list, .tf-list.tf-sub { margin-top: 10px; }
+    .tf-list.tf-sub > li { background: #fff; }
+    .tf-more summary { cursor: pointer; list-style: none; position: relative; padding-right: 28px; }
+    .tf-more summary::-webkit-details-marker { display: none; }
+    .tf-more summary::after { content: "+"; position: absolute; right: 0; top: 0; font-size: 20px; color: #D9564A; }
+    .tf-more[open] summary::after { content: "−"; }
+    .tf-platforms { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .tf-platform { display: flex; gap: 12px; align-items: center; padding: 14px; border-radius: 14px; background: #FBF7F6; text-decoration: none; color: inherit; }
+    .tf-platform img { width: 44px; height: 44px; border-radius: 10px; object-fit: contain; background: #fff; flex: none; }
+    .tf-platform-name { font-weight: 700; font-size: 15px; color: #D9564A; }
+    .tf-platform-stores { font-size: 13px; color: #6b5250; line-height: 1.5; }
+    .tf-vjw { display: inline-block; margin-top: 14px; color: #6C4FD8; font-weight: 600; font-size: 15px; text-decoration: none; }
+    #tf-faq .tax-faq-item { border-color: #f0e2df; }
+    .tf-cta-card { text-align: center; }
+    .tax-faq-more { display: inline-block; margin: 14px 0 0 12px; color: #D9564A; font-size: 14px; font-weight: 600; text-decoration: none; }
+
+    /* 懸浮地圖按鈕（取代原本的「附近商家地圖」分頁） */
+    .map-fab { position: fixed; right: 24px; bottom: 24px; z-index: 999; width: 60px; height: 60px; border-radius: 50%; border: none; cursor: pointer;
+      background: #fff; color: #D9564A; box-shadow: 0 4px 16px rgba(66,40,38,0.25); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
+      font-size: 11px; font-weight: 700; font-family: inherit; transition: bottom 0.3s ease-out; }
+    .map-fab svg { width: 24px; height: 24px; }
+    .map-fab.on-map { background: #FF7E70; color: #fff; }
+    body.has-download-banner .map-fab { bottom: 100px; }
+    @media (max-width: 900px) {
+      .map-fab { right: 16px; bottom: 16px; width: 56px; height: 56px; }
+      .tf-wrap { padding: 8px 16px 40px; }
+      .tf-hero, .tf-card { padding: 20px 16px; }
+      .tf-h1 { font-size: 24px; }
+    }
+
+    /* Bottom Info 區塊 - 根據 Figma Desktop 1200 設計 */
+    .bottom-info-section {
+      display: block;
+      padding: 0;
+      max-width: 1400px;
+      margin: 0 auto;
+      width: 100%;
+      height: 750px; /* 根據 Figma height: 595px */
+      position: relative;
+      box-sizing: border-box;
+    }
+
+    /* 桌面版顯示桌面下載按鈕，隱藏手機下載按鈕 */
+    .bottom-info-downloads.desktop-downloads {
+      display: flex;
+    }
+
+    .bottom-info-downloads.mobile-downloads {
+      display: none;
+    }
+
+    .bottom-info-card {
+      position: relative;
+      border-radius: 30px; /* 從 12px 改為 30px，根據 Figma image cornerRadius:30 */
+      overflow: hidden;
+      background: #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      width: 100%;
+      max-width: 1400px; /* 根據 Figma image width: 1400px */
+      height: 698px; /* 根據 Figma image height: 554px */
+      margin: 40px auto 0; /* 水平置中 */
+      box-sizing: border-box;
+    }
+
+    .bottom-info-image {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 30px; /* 根據 Figma cornerRadius:30 */
+    }
+
+    /* 下載按鈕覆蓋在圖片裡面 - 根據 Figma: google_play x:68, y:1854, app_store x:264, y:1854 */
+    /* 相對於 image (x:33, y:1413): google_play x:68-33=35, y:1854-1413=441, app_store x:264-33=231, y:1854-1413=441 */
+    .bottom-info-downloads {
+      position: absolute;
+      left: 125px; /* google_play 相對於 image x:35px */
+      bottom: 113px; /* image height 554 - (button y 1854 - image y 1413) = 554 - 441 = 113px */
+      display: flex;
+      gap: 28px; /* app_store x:231 - google_play x:35 - google_play width 168 = 28px */
+      padding: 0;
+      box-sizing: border-box;
+      pointer-events: none; /* 容器本身不吃點擊，只讓裡面的按鈕吃 */
+    }
+
+    .bottom-info-downloads a {
+      width: 168px; /* 根據 Figma: 兩個按鈕都是 168px */
+      height: 56px; /* 根據 Figma: 兩個按鈕都是 56px */
+      pointer-events: auto;
+      display: block;
+    }
+
+    .bottom-info-downloads img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    @media (max-width: 900px) {
+      /* 手機版 - 根據 Figma Mobile 390 設計 */
+      .header-section {
+        background: transparent !important;
+        padding: 0 !important;
+        height: 134px !important; /* 覆蓋桌面版的 199px */
+        position: relative;
+        overflow: visible;
+        border-bottom: none;
+        box-shadow: none;
+      }
+
+      /* Mobile Header 背景圖 - 根據 Figma: x:1395, y:-10, width:399, height:106 */
+      .header-section::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: 104px !important; /* Header 高度，覆蓋桌面版的 height */
+        background-image: url('../drawables/header_bg.webp') !important;
+        background-size: cover;
+        background-position: center top;
+        background-repeat: no-repeat;
+        z-index: 0;
+      }
+
+      .header-content {
+        max-width: 390px !important; /* 覆蓋桌面版的 1200px */
+        margin: 0 auto;
+        width: 100%;
+        height: 104px !important; /* 覆蓋桌面版的 199px */
+        position: relative;
+        padding: 0;
+        z-index: 1;
+      }
+
+      /* 隱藏桌面端元素 */
+      .header-content > .logo-box:first-child,
+      .header-content > .main-title:not(.mobile-title),
+      .header-top-row {
+        display: none !important;
+      }
+
+      /* 手機版 Logo - Figma: x:13, y:16, 62x63 */
+      .mobile-logo {
+        position: absolute;
+        left: 13px;
+        top: 16px;
+        width: 62px;
+        height: 63px;
+        display: block !important;
+        border-radius: 12px;
+        overflow: hidden;
+        background: #d9d9d9;
+        z-index: 5;
+      }
+
+      .mobile-logo img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+      }
+
+      /* 標題 "日本優惠券" - Figma: x:84, y:20, w:150, h:36 */
+      .mobile-title {
+        display: block;
+        position: absolute;
+        left: 90px;
+        top: 20px;
+      }
+
+      .mobile-title .mobile-title-text {
+        font-size: 30px;
+        font-weight: 700;
+        color: #422826;
+        margin: 0;
+        line-height: 36px;
+        width: 150px;
+        height: 36px;
+        font-family: 'Inter', 'Arial', 'Microsoft JhengHei', sans-serif;
+      }
+
+      /* 品牌 "JUNLANDO" - 手機版樣式 */
+      .mobile-title .brand-subname {
+        position: absolute;
+        left: 3px; /* 貼齊 title 的右邊，title width 是 150px */
+        top: 41px; /* 61 - 20 = 41 (相對於 mobile-title) */
+        font-size: 14px;
+        font-weight: 500;
+        color: #422826;
+        margin: 0;
+        line-height: 17px;
+        width: auto; /* 改為 auto，讓寬度根據內容自動調整 */
+        height: 17px;
+        font-family: 'Inter', 'Arial', 'Microsoft JhengHei', sans-serif;
+      }
+
+      /* 副標題 - Figma: x:32, y:110, w:327, h:24, 20px, Medium, #605353 */
+      .header-subtitle-section {
+        display: block !important;
+        position: absolute;
+        left: 32px;
+        top: 110px;
+        z-index: 5;
+        width: 327px;
+        border: none;
+        box-shadow: none;
+      }
+
+      .header-subtitle-section .subtitle-title {
+        font-size: 20px;
+        font-weight: 500;
+        color: #605353;
+        line-height: 24px;
+        font-family: 'Inter', 'Arial', 'Microsoft JhengHei', sans-serif;
+        margin: 0;
+        padding: 0;
+        display: block;
+        width: 327px;
+        height: 24px;
+        border: none;
+        box-shadow: none;
+      }
+
+      /* 移除副標題描述（Figma 中沒有） */
+      .header-subtitle-section .subtitle-description {
+        display: none;
+      }
+
+      /* 手機版下載按鈕 - 根據 Figma: x:257, y:20, 108x45, 圓角12, 邊框 #E1685F */
+      .desktop-download-section {
+        display: none !important; /* 隱藏桌面版的下載按鈕 */
+      }
+
+      .desktop-download-section.mobile-download-section {
+        position: absolute;
+        right: 10px; /* 右側對齊 */
+        top: 20px; /* 根據 Figma */
+        display: block !important;
+        z-index: 10;
+      }
+
+      .mobile-download-image-link {
+        display: block;
+        text-decoration: none;
+        cursor: pointer;
+        transition: transform 0.2s;
+      }
+
+      .mobile-download-image-link:hover {
+        transform: scale(1.05);
+      }
+
+      .mobile-download-image-link:active {
+        transform: scale(0.95);
+      }
+
+      .mobile-download-image-link img {
+        width: auto;
+        height: 40px; /* 根據常見的下載按鈕高度 */
+        display: block;
+      }
+      
+      /* 桌面版隱藏手機版 Logo */
+      .mobile-logo {
+        display: none;
+      }
+
+      /* 顯示移動端下載按鈕區域 */
+      .header-top-row {
+        display: none; /* 使用新的布局，隱藏舊的 */
+      }
+
+      .mobile-download-buttons {
+        display: none;
+      }
+
+      .container {
+        flex-direction: column;
+        padding: 0;
+        max-width: 100%;
+      }
+
+      .main-content {
+        width: 100%;
+        padding: 0;
+      }
+
+      /* Coupon 列表 - 手機版改為單列布局 */
+      .coupon-list {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding: 12px 24px 0 24px;
+        grid-template-columns: none; /* 覆蓋桌面版的 grid */
+        max-width: 100%;
+        justify-content: flex-start;
+        min-height: 220px !important; /* 預留一張卡片的高度（約 390px 寬度對應約 219px 高度），避免內容載入時跳動 */
+      }
+
+      /* 手機版隱藏桌面版側邊下載區（下載 App 隨時隨地獲取折扣...） */
+      .sidebar {
+        display: none;
+      }
+
+      /* 手機版 Bottom Info 區塊 */
+      .bottom-info-section {
+        padding: 16px 16px 70px !important;
+        max-width: 100% !important;
+        height: auto !important;
+      }
+
+      /* 手機版顯示手機下載按鈕，隱藏桌面下載按鈕 */
+      .bottom-info-downloads.desktop-downloads {
+        display: none !important;
+      }
+
+      .bottom-info-downloads.mobile-downloads {
+        display: flex !important;
+      }
+
+      .bottom-info-card {
+        width: 100% !important;
+        max-width: 100% !important; /* 覆蓋桌面版的 max-width */
+        height: auto !important; /* 覆蓋桌面版的固定高度 */
+        margin: 0 !important; /* 覆蓋桌面版的 margin */
+        border-radius: 12px !important; /* 覆蓋桌面版的 30px */
+      }
+
+      .bottom-info-image {
+        border-radius: 12px !important; /* 覆蓋桌面版的 30px */
+      }
+
+      .bottom-info-downloads {
+        position: absolute;
+        left: 0 !important; /* 覆蓋桌面版的 left */
+        right: 0;
+        bottom: 35px !important; /* 覆蓋桌面版的 bottom */
+        display: flex;
+        gap: 8px !important; /* 覆蓋桌面版的 gap */
+        padding: 0 16px !important; /* 覆蓋桌面版的 padding */
+        box-sizing: border-box;
+        pointer-events: none;
+      }
+
+      .bottom-info-downloads a {
+        flex: 1 !important; /* 覆蓋桌面版的固定寬度 */
+        width: auto !important;
+        height: auto !important;
+        pointer-events: auto;
+        display: block;
+      }
+
+      /* 手機版 Coupon Card - 根據 Figma Mobile 390 設計 */
+      .coupon-card {
+        width: 100% !important; /* 覆蓋桌面版的固定寬度 */
+        height: auto !important;
+        border-radius: 0;
+        margin-bottom: 16px; /* 使用 gap 控制間距 */
+        background: transparent;
+        border: none;
+        box-shadow: none;
+      }
+
+      .coupon-card-inner {
+        background: #fff;
+      }
+
+      .coupon-header {
+        padding: 12px 16px;
+        background: #fff5f5;
+        border-bottom: 1px solid #ffe0e0;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .coupon-logo {
+        width: 56px;
+        height: 56px;
+        border-radius: 10px;
+        flex-shrink: 0;
+        object-fit: contain;
+        background: white;
+        padding: 4px;
+      }
+
+      .coupon-title {
+        font-size: 20px;
+        font-weight: 700;
+        color: #333;
+        flex: 1;
+        line-height: 1.4;
+      }
+
+      .coupon-status {
+        background-color: #0080FF;
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 14px;
+        color: white;
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .coupon-details {
+        padding: 16px;
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .discount-badge {
+        background-color: #e53935;
+        color: white;
+        font-size: 32px;
+        font-weight: 700;
+        padding: 12px 16px;
+        border-radius: 8px;
+        min-width: 90px;
+        text-align: center;
+        flex-shrink: 0;
+        line-height: 1.2;
+      }
+
+      .coupon-info {
+        flex: 1;
+        font-size: 14px;
+        color: #555;
+        line-height: 1.5;
+      }
+
+      .coupon-info strong {
+        display: block;
+        color: #e53935;
+        font-size: 15px;
+        font-weight: 600;
+        margin-bottom: 6px;
+      }
+
+      .coupon-info small {
+        display: block;
+        color: #999;
+        font-size: 13px;
+        margin-top: 4px;
+      }
+
+      /* 手機版 Filter 區域 - 根據 Figma Mobile 390 設計 */
+      .main-content {
+        padding: 0;
+      }
+
+      /* 減少 navigation 和 filter 之間的距離 */
+      .main-nav {
+        margin-bottom: 0;
+      }
+
+      .filter-bar {
+        background-color: transparent !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        margin-top: -10px !important; /* 減少與 navigation 的距離 */
+        margin-bottom: 0 !important;
+        border-radius: 0 !important;
+        border: none !important;
+        width: 100vw !important;
+        max-width: 100vw !important;
+        height: auto !important; /* 覆蓋桌面版的固定高度 */
+        position: relative;
+        overflow: hidden;
+        margin-left: calc(-50vw + 50%) !important;
+        margin-right: calc(-50vw + 50%) !important;
+        left: 0;
+        right: 0;
+      }
+
+      /* #e75e51 背景覆蓋全寬，只到 search bar 區域 - Figma: 高度65px */
+      .filter-bar::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: 65px !important; /* 覆蓋桌面版的 78px */
+        background-color: #e75e51;
+        z-index: 0;
+      }
+
+      /* Search bar 在上方 - Figma: 輸入框 x:13, y:12, 283x40, 按鈕 x:296, y:12, 80x40 */
+      .search-container {
+        position: relative !important;
+        z-index: 1;
+        display: flex;
+        gap: 0;
+        margin: 12px 13px !important; /* 覆蓋桌面版的 margin */
+        width: calc(100% - 26px) !important;
+        max-width: 390px !important; /* 覆蓋桌面版的 max-width */
+        padding: 0 !important; /* 覆蓋桌面版的 padding */
+        margin-left: auto;
+        margin-right: auto;
+        box-sizing: border-box;
+      }
+
+      .search-container input {
+        width: 283px !important; /* 覆蓋桌面版的 871px */
+        height: 40px;
+        font-size: 16px;
+        padding: 0 16px !important; /* 覆蓋桌面版的 padding */
+        border: none;
+        border-radius: 10px 0 0 10px;
+        background: #ffffff;
+        color: #333;
+        box-sizing: border-box;
+      }
+
+      .search-container input::placeholder {
+        color: #b3b3b3;
+        font-size: 16px;
+        font-weight: 400;
+      }
+
+      .search-container button {
+        width: 80px !important; /* 覆蓋桌面版的 246px */
+        height: 40px;
+        background-color: #ffa94d;
+        color: #ffffff;
+        border: none;
+        border-radius: 0 10px 10px 0;
+        font-size: 16px;
+        font-weight: 700;
+        padding: 0;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        margin-left: 0;
+      }
+
+      .search-container button:hover {
+        background-color: #ff9800;
+      }
+
+      /* Category tabs 在下方 - Figma: y:65, 高度39px, 可左右滑動, 與 search bar 有間距 */
+      .category-tabs {
+        position: relative !important; /* 覆蓋桌面版的 absolute */
+        top: auto !important; /* 覆蓋桌面版的 top: 78px */
+        left: auto !important;
+        right: auto !important;
+        z-index: 1;
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none; /* Firefox */
+        -ms-overflow-style: none; /* IE and Edge */
+        gap: 0;
+        margin-top: 0;
+        padding-top: 0;
+        padding-bottom: 0;
+        padding-left: 0;
+        padding-right: 0;
+        margin-left: 0;
+        margin-right: 0;
+        width: 100% !important;
+        max-width: 100% !important; /* 覆蓋桌面版的 max-width */
+        justify-content: flex-start;
+        box-sizing: border-box;
+      }
+
+      /* 隱藏滾動條但保持滾動功能 */
+      .category-tabs::-webkit-scrollbar {
+        display: none; /* Chrome, Safari, Opera */
+      }
+
+      .category-tab {
+        flex-shrink: 0;
+        height: 39px !important; /* 覆蓋桌面版的 44px */
+        min-width: auto;
+        width: auto !important; /* 覆蓋桌面版的固定寬度 156px */
+        padding: 0 16px !important; /* 覆蓋桌面版的 padding: 0 */
+        white-space: nowrap;
+        font-size: 16px !important; /* 覆蓋桌面版的 20px */
+        font-weight: 400;
+        font-family: 'Inter', 'Arial', 'Microsoft JhengHei', sans-serif;
+        border: 1px solid #e75e51;
+        border-radius: 0;
+        background: #ffebed;
+        color: #e75e51;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+        margin-right: 0;
+        box-sizing: border-box;
+        line-height: 24px;
+      }
+
+      /* Tab 選中狀態 - 背景 #e75e51, 字白色 */
+      .category-tab.active {
+        background-color: #e75e51;
+        color: #ffffff;
+        border: 1px solid #e75e51;
+      }
+
+      /* Tab 未選中狀態 - 背景 #ffebed, 字 #e75e51, 邊框 #e75e51 */
+      .category-tab:not(.active) {
+        background-color: #ffebed;
+        color: #e75e51;
+        border: 1px solid #e75e51;
+      }
+
+      .category-tab:hover {
+        opacity: 0.9;
+      }
+    }
+  
+    /* ===== 越南文版專用調整 ===== */
+    .header-subtitle-section { left: 50%; transform: translateX(-50%); }
+    .main-nav li { font-family: 'Inter', 'Arial', sans-serif; } /* 越南文版改用一致的無襯線 */
+    .tf-notice strong, .tf-step-title, .tf-tile-title { overflow-wrap: anywhere; }
+    /* bottom_info 英文圖還沒補之前的替代畫面：圖檔載入失敗時才會出現（card 加上 no-image） */
+    .bottom-info-copy { display: none; }
+    .bottom-info-card.no-image { height: 340px; background: linear-gradient(135deg, #FFD3CD 0%, #F79A90 100%); }
+    .bottom-info-card.no-image picture { display: none; }
+    .bottom-info-card.no-image .bottom-info-copy { display: block; position: absolute; left: 125px; top: 56px; right: 40px; color: #8E2F3C; }
+    .bottom-info-copy-title { font-size: 36px; font-weight: 700; line-height: 1.25; }
+    .bottom-info-copy-sub { font-size: 18px; font-weight: 600; margin-top: 10px; }
+    .bottom-info-section:has(.no-image) { height: auto; min-height: 0; margin-bottom: 32px; }
+    .bottom-info-card.no-image .bottom-info-downloads.desktop-downloads { bottom: 48px; }
+    @media (max-width: 900px) {
+      .header-subtitle-section .subtitle-title { white-space: nowrap; }
+      .main-nav li { flex: 1; min-width: 0; font-size: 15px; white-space: nowrap; }
+      .mobile-title .mobile-title-text { font-size: 18px; width: auto; white-space: nowrap; }
+      .bottom-info-section:has(.no-image) { height: auto !important; min-height: 0 !important; }
+      .bottom-info-card.no-image { height: 300px !important; }
+      .bottom-info-card.no-image .bottom-info-copy { left: 24px; right: 24px; top: 40px; text-align: center; }
+      .bottom-info-copy-title { font-size: 22px; }
+      .bottom-info-copy-sub { font-size: 14px; }
+    }
+    /* ===== 越南文專用：大寫字母上面會疊兩層符號（Ế、Ộ），行高要比英文大 ===== */
+    .ticket-store-name { line-height: 1.28; }
+    .ticket-percent:not(.is-long) { font-size: calc(72 / 635 * 100cqw); } /* 「Giảm」比「OFF」寬，縮小一點才不會碰到票券右邊的缺口 */
+    .main-nav li, .search-container input, .search-container button { font-family: 'Inter', 'Arial', sans-serif; }
+    @media (min-width: 901px) { .category-tab { font-size: 17px; } }
+  </style>
+
+  <!-- Firebase - 延遲加載，不阻塞頁面渲染 -->
+  <script type="module" defer>
+    // 等待頁面加載完成後再初始化 Firebase
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initFirebase);
+    } else {
+      // 如果 DOM 已經加載完成，使用 setTimeout 延遲執行
+      setTimeout(initFirebase, 0);
+    }
+
+    async function initFirebase() {
+      try {
+        // 動態導入 Firebase 模組（延遲加載）
+        const { initializeApp } = await import("https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js");
+        const { getAnalytics, logEvent } = await import("https://www.gstatic.com/firebasejs/12.6.0/firebase-analytics.js");
+
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+          apiKey: "AIzaSyDOc1-a54mn3BCZzAhol5o7tJ-TH72uA1A",
+          authDomain: "couponweb-fc6f9.firebaseapp.com",
+          projectId: "couponweb-fc6f9",
+          storageBucket: "couponweb-fc6f9.firebasestorage.app",
+          messagingSenderId: "833095007382",
+          appId: "1:833095007382:web:10aca346a680ce9947d6b7",
+          measurementId: "G-VGPEQDL1RH"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const analytics = getAnalytics(app);
+        
+        // 将 analytics 和 logEvent 暴露到全局，供其他脚本使用
+        window.analytics = analytics;
+        window.logEvent = logEvent;
+      } catch (error) {
+        console.warn('Firebase 初始化失敗（不影響頁面功能）:', error);
+      }
+    }
+  </script>
+</head>
+<body>
+  <header class="header-section">
+    <div class="header-content">
+      <!-- 桌面端布局：logo 和标题在同一行 -->
+      <div class="logo-box">
+        <img src="../drawables/net_icon.webp" alt="COUPON" />
+      </div>
+      <div class="main-title">
+        <h1>Coupon Nhật Bản</h1>
+        <div class="brand-subname">JUNLANDO</div>
+      </div>
+      <!-- 移动端布局：logo 和下载按钮在第一行，标题在第二行 -->
+      <div class="header-top-row">
+        <div class="logo-box">
+          <img src="../drawables/net_icon.webp" alt="COUPON" />
+        </div>
+        <div class="mobile-download-buttons">
+          <span class="mobile-download-label">Tải ứng dụng</span>
+          <div style="display: flex; gap: 8px; align-items: center;">
+            <a href="https://apps.apple.com/app/6449156306" 
+               target="_blank" 
+               rel="noopener noreferrer"
+               class="mobile-download-btn">
+              <img src="../drawables/app_store_icon.png" alt="App Store" />
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.junlando.japancoupon" 
+               target="_blank" 
+               rel="noopener noreferrer"
+               class="mobile-download-btn">
+              <img src="../drawables/google_play_icon.png" alt="Google Play" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- 手機版 Logo -->
+      <div class="mobile-logo">
+        <img src="../drawables/net_icon.webp" alt="COUPON" />
+      </div>
+      <!-- 手機版標題 - 根據 Figma Mobile 390 -->
+      <div class="main-title mobile-title">
+        <div class="mobile-title-text">Coupon Nhật Bản</div>
+        <div class="brand-subname">JUNLANDO</div>
+      </div>
+      <!-- 手機版副標題區塊 -->
+      <div class="header-subtitle-section">
+        <h2 class="subtitle-title">Coupon mua sắm Nhật Bản 2026</h2>
+      </div>
+      <!-- 手機版下載按鈕 - 根據設備類型顯示對應的圖片 -->
+      <div class="desktop-download-section mobile-download-section">
+        <a href="#" id="header-download-link" class="mobile-download-image-link" target="_blank" rel="noopener noreferrer">
+          <img id="mobile-download-image" src="" alt="Tải ứng dụng" />
+        </a>
+      </div>
+      <!-- 桌面版下載按鈕 - 根據 Figma Desktop 1200 -->
+      <div class="desktop-download-section">
+        <div class="download-box-wrapper">
+          <a href="https://play.google.com/store/apps/details?id=com.junlando.japancoupon" 
+             target="_blank" 
+             rel="noopener noreferrer"
+             class="download-icon-btn google-play"
+             id="desktop-google-play-link">
+            <img src="/google_play_downnload.png" alt="Google Play" />
+          </a>
+          <a href="https://apps.apple.com/app/6449156306" 
+             target="_blank" 
+             rel="noopener noreferrer"
+             class="download-icon-btn app-store"
+             id="desktop-app-store-link">
+            <img src="/app_store_download.png" alt="App Store" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <ul>
+      <li class="nav-tab active" data-tab="coupons">Coupon</li>
+      <li class="nav-tab" data-tab="taxfree">Luật hoàn thuế mới</li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <main class="main-content">
+      <!-- 優惠券內容 -->
+      <div class="coupon-content" id="coupon-content">
+      <section class="filter-bar">
+        <!-- Search bar 在上方 -->
+        <div class="search-container">
+          <input type="text" id="search-input" placeholder="Tìm coupon" />
+          <button onclick="filterCoupons()">Tìm</button>
+        </div>
+        <!-- Category tabs 在下方 - 動態生成 -->
+        <div class="category-tabs" id="category-filters">
+          <!-- Category tabs 將由 JavaScript 動態生成 -->
+        </div>
+      </section>
+
+      <section class="coupon-list" id="coupon-list">
+        <div class="empty-state">
+          <div class="empty-state-icon">📋</div>
+          <div class="empty-state-text">Đang tải...</div>
+        </div>
+      </section>
+
+      <!-- 免稅 QA：2026/11/1 新制（先付稅、出境再退稅）常見問題。
+           越南文翻譯自英文版 en/index.html，內容跟中文版首頁同一批題目；中文版改了這裡要手動同步。
+           上方 HTML 與下面的 FAQPage JSON-LD 要一起改。 -->
+      <style>
+        .tax-faq { max-width: 1260px; margin: 40px auto 0; padding: 0; }
+        .tax-faq h2 { font-size: 20px; color: #422826; margin-bottom: 4px; }
+        .tax-faq-sub { font-size: 14px; color: #8a6f6c; margin: 0 0 12px; }
+        .tax-faq-list { display: flex; flex-direction: column; gap: 8px; }
+        .tax-faq-item { background: #fff; border: 1px solid #f0e2df; border-radius: 12px; }
+        .tax-faq-item summary { list-style: none; cursor: pointer; padding: 14px 44px 14px 16px; font-size: 15px; font-weight: 600; color: #422826; position: relative; line-height: 1.5; }
+        .tax-faq-item summary::-webkit-details-marker { display: none; }
+        .tax-faq-item summary::after { content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-size: 20px; font-weight: 400; color: #D9564A; }
+        .tax-faq-item[open] summary::after { content: "−"; }
+        .tax-faq-answer { padding: 0 16px 14px; font-size: 14px; line-height: 1.7; color: #5a4442; }
+        .tax-faq-answer p { margin: 0 0 8px; }
+        .tax-faq-answer p:last-child { margin-bottom: 0; }
+        .tax-faq-cta { display: inline-block; margin-top: 14px; padding: 10px 18px; border-radius: 999px; background: #FF7E70; color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; }
+        @media (max-width: 1300px) { .tax-faq { padding: 0 16px; } }
+      </style>
+      <section class="tax-faq" id="tax-free-faq">
+        <h2>Chế độ hoàn thuế mới của Nhật Bản: Hỏi &amp; Đáp</h2>
+        <p class="tax-faq-sub">Từ ngày 1/11/2026: trả giá đã gồm thuế trước, nhận lại tiền thuế khi rời Nhật</p>
+        <div class="tax-faq-list">
+          <details class="tax-faq-item" data-category="shopping">
+            <summary>Khi mua sắm tôi cần làm gì?</summary>
+            <div class="tax-faq-answer"><p>Từ ngày 1/11/2026, khi mua sắm bạn trả giá đã gồm thuế và đăng ký cách nhận tiền hoàn theo hướng dẫn của cửa hàng. Sau khi hải quan xác nhận hàng lúc bạn rời Nhật, cửa hàng sẽ hoàn thuế vào tài khoản bạn đã đăng ký.</p></div>
+          </details>
+          <details class="tax-faq-item" data-category="shopping">
+            <summary>Có cần giữ hóa đơn không?</summary>
+            <div class="tax-faq-answer"><p>Nên giữ. Theo chế độ mới, điều kiện hoàn thuế được xác nhận bằng dữ liệu mua hàng điện tử gắn với hộ chiếu, nên ở sân bay bạn chỉ cần quét hộ chiếu. Tuy vậy, mã QR trên hóa đơn dùng để đăng ký cách nhận tiền hoàn, cho biết cửa hàng dùng nền tảng hoàn thuế nào, và bạn sẽ cần hóa đơn để đối chiếu số tiền cho đến khi nhận được tiền hoàn.</p></div>
+          </details>
+          <details class="tax-faq-item" data-category="goods">
+            <summary>Có được dùng bánh kẹo hay mỹ phẩm đã mua khi còn ở Nhật không?</summary>
+            <div class="tax-faq-answer"><p>Không. Hàng tiêu dùng không còn phải đóng túi niêm phong, nhưng bạn không được ăn hoặc dùng tại Nhật – hãy giữ lại để hải quan kiểm tra khi rời Nhật. Hải quan kiểm tra theo từng lần mua; nếu có món không đạt điều kiện, việc hoàn thuế của cả lần mua đó có thể bị ảnh hưởng, vì vậy hãy thanh toán riêng những món cần dùng ngay.</p></div>
+          </details>
+          <details class="tax-faq-item" data-category="goods">
+            <summary>Phải mang hàng miễn thuế ra khỏi Nhật trong thời hạn nào?</summary>
+            <div class="tax-faq-answer"><p>Trong vòng 90 ngày kể từ ngày mua. Quá thời hạn này, bạn sẽ bị thu lại phần thuế tiêu dùng đã được miễn.</p></div>
+          </details>
+          <details class="tax-faq-item" data-category="departure">
+            <summary>Làm thủ tục hoàn thuế khi nào?</summary>
+            <div class="tax-faq-answer"><p>Vào ngày rời Nhật, trước khi làm thủ tục chuyến bay và ký gửi hành lý. Trước tiên hãy xác nhận điều kiện hoàn thuế tại máy KIOSK của hải quan ở sân bay – tại một số sân bay có thể làm trực tuyến bằng Visit Japan Web qua Wi-Fi chỉ định – rồi mới ký gửi hành lý. Hãy đến sân bay sớm.</p></div>
+          </details>
+          <details class="tax-faq-item" data-category="departure">
+            <summary>Tôi đã dùng Visit Japan Web, sao còn phải đăng ký với nền tảng hoàn thuế?</summary>
+            <div class="tax-faq-answer"><p>Bạn cần cả hai vì chúng có vai trò khác nhau. Visit Japan Web dùng để hải quan xác nhận, chứng minh bạn thật sự đã mang hàng ra khỏi Nhật. Các nền tảng hoàn thuế (J-TaxRefund, JPrefund, Global Blue, PIE VAT...) là những công ty mà cửa hàng hợp tác để trả tiền lại cho bạn.</p><p>Bạn không cần đăng ký mọi nền tảng, chỉ cần nền tảng của cửa hàng nơi bạn đã mua. Mã QR trên hóa đơn sẽ cho biết đó là nền tảng nào.</p></div>
+          </details>
+          <details class="tax-faq-item" data-category="refund">
+            <summary>Tôi có được hoàn đủ 10% không?</summary>
+            <div class="tax-faq-answer"><p>Không phải lúc nào cũng vậy. Các nền tảng hoàn thuế thu phí khoảng 1.5%–3%, và mỗi cửa hàng tự quyết định chịu phí này hay để khách trả. Ví dụ, Don Quijote và BicCamera đã thông báo sẽ chịu phí, nên nếu hoàn về thẻ tín dụng bạn nhận đủ 10%; nhận tiền mặt ở sân bay sẽ mất thêm phí. Số tiền thực tế vui lòng xem thông báo của cửa hàng.</p></div>
+          </details>
+        </div>
+        <a href="https://play.google.com/store/apps/details?id=com.junlando.japancoupon" target="_blank" rel="noopener" class="tax-faq-cta" id="tax-faq-app-link">Tải ứng dụng để quản lý hoàn thuế</a>
+        <a href="#tax-free" class="tax-faq-more" id="tax-faq-more-link">Xem hướng dẫn hoàn thuế đầy đủ →</a>
+      </section>
+      <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Khi mua sắm tôi cần làm gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Từ ngày 1/11/2026, khi mua sắm bạn trả giá đã gồm thuế và đăng ký cách nhận tiền hoàn theo hướng dẫn của cửa hàng. Sau khi hải quan xác nhận hàng lúc bạn rời Nhật, cửa hàng sẽ hoàn thuế vào tài khoản bạn đã đăng ký."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có cần giữ hóa đơn không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nên giữ. Theo chế độ mới, điều kiện hoàn thuế được xác nhận bằng dữ liệu mua hàng điện tử gắn với hộ chiếu, nên ở sân bay bạn chỉ cần quét hộ chiếu. Tuy vậy, mã QR trên hóa đơn dùng để đăng ký cách nhận tiền hoàn, cho biết cửa hàng dùng nền tảng hoàn thuế nào, và bạn sẽ cần hóa đơn để đối chiếu số tiền cho đến khi nhận được tiền hoàn."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Có được dùng bánh kẹo hay mỹ phẩm đã mua khi còn ở Nhật không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Hàng tiêu dùng không còn phải đóng túi niêm phong, nhưng bạn không được ăn hoặc dùng tại Nhật – hãy giữ lại để hải quan kiểm tra khi rời Nhật. Hải quan kiểm tra theo từng lần mua; nếu có món không đạt điều kiện, việc hoàn thuế của cả lần mua đó có thể bị ảnh hưởng, vì vậy hãy thanh toán riêng những món cần dùng ngay."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Phải mang hàng miễn thuế ra khỏi Nhật trong thời hạn nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trong vòng 90 ngày kể từ ngày mua. Quá thời hạn này, bạn sẽ bị thu lại phần thuế tiêu dùng đã được miễn."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Làm thủ tục hoàn thuế khi nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vào ngày rời Nhật, trước khi làm thủ tục chuyến bay và ký gửi hành lý. Trước tiên hãy xác nhận điều kiện hoàn thuế tại máy KIOSK của hải quan ở sân bay – tại một số sân bay có thể làm trực tuyến bằng Visit Japan Web qua Wi-Fi chỉ định – rồi mới ký gửi hành lý. Hãy đến sân bay sớm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi đã dùng Visit Japan Web, sao còn phải đăng ký với nền tảng hoàn thuế?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bạn cần cả hai vì chúng có vai trò khác nhau. Visit Japan Web dùng để hải quan xác nhận, chứng minh bạn thật sự đã mang hàng ra khỏi Nhật. Các nền tảng hoàn thuế (J-TaxRefund, JPrefund, Global Blue, PIE VAT...) là những công ty mà cửa hàng hợp tác để trả tiền lại cho bạn. Bạn không cần đăng ký mọi nền tảng, chỉ cần nền tảng của cửa hàng nơi bạn đã mua. Mã QR trên hóa đơn sẽ cho biết đó là nền tảng nào."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi có được hoàn đủ 10% không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không phải lúc nào cũng vậy. Các nền tảng hoàn thuế thu phí khoảng 1.5%–3%, và mỗi cửa hàng tự quyết định chịu phí này hay để khách trả. Ví dụ, Don Quijote và BicCamera đã thông báo sẽ chịu phí, nên nếu hoàn về thẻ tín dụng bạn nhận đủ 10%; nhận tiền mặt ở sân bay sẽ mất thêm phí. Số tiền thực tế vui lòng xem thông báo của cửa hàng."
+      }
+    }
+  ]
+}
+      </script>
+
+      <!-- Bottom Info 區塊（使用 picture 標籤優化圖片加載） -->
+      <section class="bottom-info-section">
+        <div class="bottom-info-card">
+          <!-- 越南文版 bottom_info 圖（drawables/bottom_info.webp、bottom_info_desktop.webp）補上前顯示的文字 -->
+          <div class="bottom-info-copy">
+            <p class="bottom-info-copy-title">Coupon Nhật Bản mới nhất,<br>tất cả ở một nơi</p>
+            <p class="bottom-info-copy-sub">Ứng dụng không thể thiếu cho chuyến đi Nhật!</p>
+          </div>
+          <picture>
+            <source media="(min-width: 901px)" srcset="drawables/bottom_info_desktop.webp">
+            <img
+              src="drawables/bottom_info.webp"
+              alt="Xem thêm coupon Nhật Bản trong ứng dụng Junlando"
+              class="bottom-info-image"
+              loading="lazy"
+              onerror="this.closest('.bottom-info-card').classList.add('no-image')"
+            />
+          </picture>
+          <!-- Desktop 下載按鈕 -->
+          <div class="bottom-info-downloads desktop-downloads" style="flex-direction: column; align-items: flex-start; gap: 10px;">
+            <div style="display: flex; gap: 28px;">
+              <a
+                href="https://apps.apple.com/app/6449156306"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="desktop-bottom-app-store-link"
+              >
+                <img
+                  src="/app_store_download.png"
+                  alt="Tải trên App Store"
+                />
+              </a>
+              <a
+                href="https://play.google.com/store/apps/details?id=com.junlando.japancoupon"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="desktop-bottom-google-play-link"
+              >
+                <img
+                  src="/google_play_downnload.png"
+                  alt="Tải trên Google Play"
+                />
+              </a>
+            </div>
+            <div style="color: #422826; font-size: 16px; font-weight: 700; pointer-events: auto;">
+              App Store ★ 5.0 (hơn 2,000 đánh giá)
+            </div>
+          </div>
+          <!-- Mobile 下載按鈕 -->
+          <div class="bottom-info-downloads mobile-downloads" style="flex-direction: column; align-items: center; gap: 12px;">
+            <div style="display: flex; gap: 8px; width: 100%;">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.junlando.japancoupon"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="bottom-google-play-link"
+                style="flex: 1;"
+              >
+                <img
+                  src="/google_play_downnload.png"
+                  alt="Tải trên Google Play"
+                />
+              </a>
+              <a
+                href="https://apps.apple.com/app/6449156306"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="bottom-app-store-link"
+                style="flex: 1;"
+              >
+                <img
+                  src="/app_store_download.png"
+                  alt="Tải trên App Store"
+                />
+              </a>
+            </div>
+            <div style="color: #ffffff; font-size: 14px; font-weight: 700; pointer-events: auto; background: rgba(0,0,0,0.3); padding: 5px 15px; border-radius: 20px;">
+              App Store ★ 5.0 (hơn 2,000 đánh giá)
+            </div>
+          </div>
+        </div>
+      </section>
+      </div>
+
+      <!-- SEO Footer -->
+
+      <!-- 地圖內容 -->
+      <div class="coupon-content hidden" id="map-content">
+        <div class="map-container active" id="map-container">
+          <div id="store-map"></div>
+            <button class="refresh-button" id="refresh-map-btn" onclick="refreshMapMarkers()">Tìm khu vực này</button>
+          <div class="map-status">
+            <span id="map-status-text">Đang tải bản đồ...</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 退稅新制分頁：內容由 App 免稅專區的 Storage data/tax_free_v2.json 產生（guides / platforms / faq_groups），
+           JSON 改了要重新產生或手動同步。地圖改成右下角的懸浮按鈕（#map-fab）。 -->
+      <div class="coupon-content hidden" id="taxfree-content">
+        <div class="tf-wrap">
+          <section class="tf-hero">
+            <span class="tf-badge">Từ 1/11/2026</span>
+            <h1 class="tf-h1">Chế độ hoàn thuế mới của Nhật Bản: Hướng dẫn đầy đủ</h1>
+            <p>Trả giá đã gồm thuế khi mua sắm, làm thủ tục xác nhận với hải quan khi rời Nhật, rồi nhận tiền hoàn từ cửa hàng.</p>
+            <nav class="tf-jump">
+              <a href="#tf-process">Các bước hoàn thuế</a><a href="#tf-rules">Quy định mới</a><a href="#tf-platforms">Nền tảng hoàn thuế</a><a href="#tf-cash">Nhận tiền mặt</a><a href="#tf-faq">Câu hỏi thường gặp</a>
+            </nav>
+          </section>
+          <section class="tf-card" id="tf-process"><h2 class="tf-h2">Quy trình hoàn thuế mới: trả thuế trước, nhận lại khi rời Nhật</h2>
+<h3 class="tf-h3">Hoàn thuế trong 4 bước</h3>
+<div class="tf-steps"><div class="tf-step" style="--tint:#D9564A"><span class="tf-step-no">1</span><div><div class="tf-step-title">Trả giá đã gồm thuế</div><div class="tf-step-detail">Đăng ký cách nhận tiền hoàn khi thanh toán, ví dụ thẻ tín dụng hoặc tài khoản ngân hàng</div></div></div><div class="tf-step" style="--tint:#D9564A"><span class="tf-step-no">2</span><div><div class="tf-step-title">Đăng ký khi rời Nhật</div><div class="tf-step-detail">Trước khi ký gửi hành lý, dùng máy KIOSK của hải quan hoặc Visit Japan Web</div></div></div><div class="tf-step" style="--tint:#D9564A"><span class="tf-step-no">3</span><div><div class="tf-step-title">Kết quả của hải quan</div><div class="tf-step-detail">Đèn xanh là hoàn tất; đèn đỏ là hải quan sẽ kiểm tra hàng</div></div></div><div class="tf-step" style="--tint:#D9564A"><span class="tf-step-no">4</span><div><div class="tf-step-title">Nhận tiền hoàn</div><div class="tf-step-detail">Sau khi xác nhận, cửa hàng hoàn tiền theo cách bạn đã đăng ký</div></div></div></div>
+<h3 class="tf-h3">2 cách đăng ký khi rời Nhật</h3>
+<div class="tf-tiles"><div class="tf-tile" style="--tint:#2E9E5B"><div class="tf-tile-title">Máy KIOSK của hải quan</div><div class="tf-tile-detail">Dùng máy tại sân bay<br>Hỗ trợ nhiều ngôn ngữ<br>In được giấy tờ miễn thuế</div></div><div class="tf-tile" style="--tint:#6C4FD8"><div class="tf-tile-title">Visit Japan Web</div><div class="tf-tile-detail">Đăng ký trực tuyến qua Wi-Fi chỉ định<br>Chỉ cần đưa mã QR</div></div></div>
+<div class="tf-notice" style="--tint:#6C4FD8"><strong>VJW cần Wi-Fi dành riêng cho thủ tục</strong><div>Wi-Fi thông thường của sân bay không dùng được – hãy kết nối mạng chỉ định ở sảnh khởi hành quốc tế.<br>Sân bay: Narita, Haneda, Kansai, Chubu, Fukuoka, New Chitose, Naha</div></div>
+<h3 class="tf-h3">Đăng ký tại máy KIOSK của hải quan</h3>
+<div class="tf-steps"><div class="tf-step" style="--tint:#2E9E5B"><span class="tf-step-no">1</span><div><div class="tf-step-title">Tìm máy KIOSK</div><div class="tf-step-detail">Thường ở gần quầy làm thủ tục bay</div></div></div><div class="tf-step" style="--tint:#2E9E5B"><span class="tf-step-no">2</span><div><div class="tf-step-title">Quét hộ chiếu</div><div class="tf-step-detail">Đặt lên máy quét để đọc thông tin</div></div></div><div class="tf-step" style="--tint:#2E9E5B"><span class="tf-step-no">3</span><div><div class="tf-step-title">Xem màu đèn</div><div class="tf-step-detail">Đèn xanh là hoàn tất; đèn đỏ là cần hải quan xử lý</div></div></div></div>
+<h3 class="tf-h3">Đăng ký bằng Visit Japan Web</h3>
+<div class="tf-steps"><div class="tf-step" style="--tint:#6C4FD8"><span class="tf-step-no">1</span><div><div class="tf-step-title">Đến sảnh khởi hành quốc tế</div><div class="tf-step-detail">Trước khi làm thủ tục bay và ký gửi hành lý</div></div></div><div class="tf-step" style="--tint:#6C4FD8"><span class="tf-step-no">2</span><div><div class="tf-step-title">Kết nối Wi-Fi dành cho thủ tục</div><div class="tf-step-detail">Không phải Wi-Fi thông thường của sân bay</div></div></div><div class="tf-step" style="--tint:#6C4FD8"><span class="tf-step-no">3</span><div><div class="tf-step-title">Mở VJW và đăng ký</div><div class="tf-step-detail">Làm theo hướng dẫn trên màn hình; kết quả hiện ở bước cuối</div></div></div></div>
+<h3 class="tf-h3">Kết quả của hải quan</h3>
+<div class="tf-tiles"><div class="tf-tile" style="--tint:#2E9E5B"><div class="tf-tile-title">Đèn xanh: hoàn tất</div><div class="tf-tile-detail">Hải quan đã xác nhận – bạn có thể ký gửi hành lý</div></div><div class="tf-tile" style="--tint:#D9473F"><div class="tf-tile-title">Đèn đỏ: kiểm tra hàng</div><div class="tf-tile-detail">Chờ tại chỗ, nhân viên sẽ hướng dẫn bạn đi kiểm tra; nếu thiếu bất kỳ món nào, cả hóa đơn đó sẽ không được hoàn thuế</div></div></div>
+<h3 class="tf-h3">Cách nhận tiền hoàn sau khi xác nhận</h3>
+<div class="tf-tiles"><div class="tf-tile" style="--tint:#2F6FDE"><div class="tf-tile-title">Thẻ tín dụng</div><div class="tf-tile-detail">Hoàn về thẻ đã thanh toán</div></div><div class="tf-tile" style="--tint:#2F6FDE"><div class="tf-tile-title">Ngân hàng di động</div><div class="tf-tile-detail">Chuyển vào tài khoản ngân hàng</div></div><div class="tf-tile" style="--tint:#2F6FDE"><div class="tf-tile-title">Cửa hàng miễn thuế</div><div class="tf-tile-detail">Tại chỗ hoặc yêu cầu trực tuyến</div></div></div>
+<div class="tf-notice" style="--tint:#E08A1E"><strong>Đăng ký trước, ký gửi hành lý sau</strong><div>Nếu ký gửi trước rồi gặp đèn đỏ, bạn sẽ phải lấy lại hành lý và mở ra kiểm tra. Hãy rời Nhật và hoàn tất thủ tục hoàn thuế trong vòng 90 ngày kể từ ngày mua, đồng thời hỏi trước cửa hàng về cách thức và điều kiện hoàn tiền.</div></div>
+</section>
+          <section class="tf-card" id="tf-rules"><h2 class="tf-h2">Tóm tắt chế độ miễn thuế mới của Nhật Bản</h2>
+<h3 class="tf-h3">Điểm chính</h3>
+<ul class="tf-list"><li><strong>Quy trình hoàn thuế mới</strong><div class="tf-li-detail">[Khi mua sắm] Trả giá đã gồm thuế và xác nhận cách nhận tiền hoàn<br>[Khi rời Nhật] Làm thủ tục xác nhận với hải quan trước khi ký gửi hành lý<br>[Sau khi xác nhận] Nhận tiền hoàn theo cách cửa hàng quy định</div></li><li><strong>Hàng tiêu dùng không còn phải đóng túi niêm phong, nhưng vẫn không được dùng tại Nhật</strong><div class="tf-li-detail">Và phải được hải quan xác nhận trong vòng 90 ngày kể từ ngày mua</div></li><li><strong>Hoàn tất thủ tục hoàn thuế trước khi rời Nhật</strong><div class="tf-li-detail">Đến sân bay sớm để không lỡ chuyến bay</div></li></ul>
+<h3 class="tf-h3">Hàng tiêu dùng</h3>
+<ul class="tf-list"><li><strong>Không còn phân biệt hàng thông thường và hàng tiêu dùng</strong></li><li><strong>Hàng tiêu dùng không cần túi niêm phong và không giới hạn số tiền tối đa</strong></li><li><strong>Không ăn hoặc dùng hàng tiêu dùng tại Nhật – giữ lại để hải quan kiểm tra khi rời Nhật</strong></li><li><strong>Hải quan kiểm tra theo từng lần mua</strong><div class="tf-li-detail">Nếu có món không đạt điều kiện, việc hoàn thuế của cả lần mua có thể bị ảnh hưởng – hãy thanh toán riêng những món cần dùng ngay</div></li></ul>
+<h3 class="tf-h3">Nên biết</h3>
+<ul class="tf-list"><li><strong>Dùng được VJW để làm thủ tục miễn thuế tại 7 sân bay lớn</strong><div class="tf-li-detail">Narita, Haneda, Kansai, Chubu, Fukuoka, New Chitose và Naha. Trước khi qua cửa an ninh, hãy làm thủ tục bằng Visit Japan Web (VJW) trong khu vực có Wi-Fi chỉ định ở sảnh khởi hành quốc tế</div></li><li><strong>Nếu nối chuyến từ nội địa sang quốc tế, hãy làm thủ tục tại sân bay cuối cùng trước khi rời Nhật</strong></li><li><strong>Với món hàng từ ¥1,000,000 trở lên, hải quan có thể yêu cầu giấy bảo hành hoặc giấy chứng nhận hàng chính hãng</strong></li></ul>
+</section>
+          <section class="tf-card" id="tf-platforms">
+            <h2 class="tf-h2">Nền tảng hoàn thuế</h2>
+            <p class="tf-sub">Việc hoàn tiền do nền tảng mà mỗi cửa hàng hợp tác xử lý. Mã QR trên hóa đơn cho biết đó là nền tảng nào – bạn chỉ cần đăng ký với nền tảng của những cửa hàng đã mua.</p>
+            <div class="tf-platforms"><a class="tf-platform" href="https://j-taxrefund.com/welcome" target="_blank" rel="noopener" data-platform="j_taxrefund"><img src="https://firebasestorage.googleapis.com/v0/b/japan-coupon.appspot.com/o/data%2Ftax_free_logo_j_taxrefund.png?alt=media" alt="J-TaxRefund" loading="lazy" width="44" height="44"><div><div class="tf-platform-name">J-TaxRefund</div><div class="tf-platform-stores">Don Quijote (DONKI), BicCamera, Daikoku Drug, Matsumoto Kiyoshi, Sapporo Drug Store</div></div></a><a class="tf-platform" href="https://jprefund.com/landing" target="_blank" rel="noopener" data-platform="jp_refund"><img src="https://firebasestorage.googleapis.com/v0/b/japan-coupon.appspot.com/o/data%2Ftax_free_logo_jp_refund.png?alt=media" alt="JPrefund" loading="lazy" width="44" height="44"><div><div class="tf-platform-name">JPrefund</div><div class="tf-platform-stores">3COINS, AEON Mall, Akachan Honpo, PARCO, HANDS (hệ thống Smart Detax)</div></div></a><a class="tf-platform" href="https://www.globalblue.com/" target="_blank" rel="noopener" data-platform="global_blue"><img src="https://firebasestorage.googleapis.com/v0/b/japan-coupon.appspot.com/o/data%2Ftax_free_logo_global_blue.png?alt=media" alt="Global Blue" loading="lazy" width="44" height="44"><div><div class="tf-platform-name">Global Blue</div><div class="tf-platform-stores">Takashimaya, Mitsukoshi Isetan, Daimaru Matsuzakaya, Hankyu, EDION, Nhà thuốc SUGI, cửa hàng hàng hiệu</div></div></a><a class="tf-platform" href="https://pievat.com/" target="_blank" rel="noopener" data-platform="pie_vat"><img src="https://firebasestorage.googleapis.com/v0/b/japan-coupon.appspot.com/o/data%2Ftax_free_logo_pie_vat.png?alt=media" alt="PIE VAT" loading="lazy" width="44" height="44"><div><div class="tf-platform-name">PIE VAT</div><div class="tf-platform-stores">Mitsui Outlet Park, LaLaport, mont-bell, Tokyu Plaza</div></div></a></div>
+            <a class="tf-vjw" href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener" id="tf-vjw-link">Mở Visit Japan Web →</a>
+          </section>
+          <section class="tf-card" id="tf-cash"><h2 class="tf-h2">Nhận tiền mặt tại sân bay: máy hoàn thuế</h2>
+<h3 class="tf-h3">Trước khi đến</h3>
+<ul class="tf-list"><li><strong>Trước tiên hãy xác nhận điều kiện hoàn thuế tại máy KIOSK của hải quan</strong><div class="tf-li-detail">Làm trước khi ký gửi hành lý – chỉ nhận được tiền mặt sau khi đã xác nhận</div></li><li><strong>Máy hoàn thuế tự động chỉ cần hộ chiếu</strong><div class="tf-li-detail">Không cần hóa đơn – nhận tiền mặt sau vài phút</div></li><li><strong>Địa điểm và giờ làm việc có thể thay đổi</strong><div class="tf-li-detail">Hãy xem trang web chính thức của sân bay trước khi đến</div></li></ul>
+<h3 class="tf-h3">Máy hoàn thuế bằng tiền mặt</h3>
+<ul class="tf-list"><li><details class="tf-more"><summary><strong>Máy hoàn tiền mặt Cash JAPAN</strong><div class="tf-li-detail">Sân bay Narita, Kansai, New Chitose, Fukuoka, Chubu và Kobe<br>Không hỗ trợ PIE VAT</div></summary><ul class="tf-list tf-sub"><li><strong>Công ty hoàn thuế liên kết (4)</strong><div class="tf-li-detail">J&amp;J Tax Free (J-TaxRefund), Smart Detax (JPrefund), Global Blue, IntaSect Communications<br>Nếu cửa hàng dùng một trong các công ty này, bạn có thể nhận tiền mặt tại Cash JAPAN<br>Không hỗ trợ PIE VAT</div></li><li><strong>Sân bay Narita T1, cánh Nam và cánh Bắc, tầng 3</strong><div class="tf-li-detail">Quầy có nhân viên 6:00–23:00</div></li><li><strong>Sân bay Narita T2, tầng 3</strong><div class="tf-li-detail">Quầy có nhân viên 6:00–23:00</div></li><li><strong>Sân bay Narita T3, tầng 3</strong><div class="tf-li-detail">Quầy có nhân viên 6:00–22:00</div></li><li><strong>Sân bay Kansai T1, tầng 4</strong><div class="tf-li-detail">Quầy 7:00–24:00<br>16 máy hoàn thuế tự động: 24 giờ</div></li><li><strong>Sân bay Kansai T2, tầng 1</strong><div class="tf-li-detail">Quầy 5:00–23:00<br>5 máy hoàn thuế tự động: 24 giờ</div></li><li><strong>Sân bay New Chitose, nhà ga quốc tế, tầng 3</strong><div class="tf-li-detail">Quầy 7:00–20:00<br>Máy hoàn thuế tự động 6:00–20:30</div></li><li><strong>Sân bay Fukuoka, nhà ga quốc tế, tầng 3</strong><div class="tf-li-detail">Quầy 7:00–21:00<br>Máy hoàn thuế tự động 6:00–21:00</div></li><li><strong>Sân bay Chubu Centrair T1, tầng 3</strong><div class="tf-li-detail">7:00–22:15</div></li><li><strong>Sân bay Chubu Centrair T2, tầng 2</strong><div class="tf-li-detail">10:00–21:30</div></li><li><strong>Sân bay Kobe T2, tầng 1</strong><div class="tf-li-detail">Chỉ có 2 máy hoàn thuế tự động: 24 giờ</div></li></ul></details></li><li><details class="tf-more"><summary><strong>Máy hoàn tiền mặt Self Tax Refund</strong><div class="tf-li-detail">Sân bay Haneda, Narita và Naha<br>Không hỗ trợ Global Blue và PIE VAT</div></summary><ul class="tf-list tf-sub"><li><strong>Công ty hoàn thuế được hỗ trợ (4)</strong><div class="tf-li-detail">JPrefund, J-TaxRefund, Global TaxRefund (Global Tax Free), InTaxFree (IntaSect Communications)<br>Nếu cửa hàng dùng một trong các công ty này, bạn có thể nhận tiền mặt tại Self Tax Refund<br>Không hỗ trợ Global Blue và PIE VAT</div></li><li><strong>Sân bay Haneda T2, tầng 3 (khu cách ly, sau xuất cảnh)</strong><div class="tf-li-detail">6:45–1:30 (hôm sau), có thể thay đổi theo chuyến bay</div></li><li><strong>Sân bay Haneda T3, tầng 3 (khu cách ly, sau xuất cảnh)</strong><div class="tf-li-detail">24 giờ</div></li><li><strong>Sân bay Narita T1, tòa trung tâm (Main Building), tầng 4 (khu công cộng, trước xuất cảnh)</strong><div class="tf-li-detail">6:00–24:00</div></li><li><strong>Sân bay Narita T2, tòa chính (Main Building), tầng 3 (khu công cộng, trước xuất cảnh)</strong><div class="tf-li-detail">6:00–24:00</div></li><li><strong>Sân bay Naha, tầng 2 (khu cách ly, sau xuất cảnh)</strong><div class="tf-li-detail">6:00–21:00</div></li></ul></details></li></ul>
+</section>
+          <section class="tf-card" id="tf-faq">
+            <h2 class="tf-h2">Câu hỏi thường gặp</h2>
+            <h3 class="tf-h3">Mua sắm</h3>
+            <div class="tax-faq-list">
+              <details class="tax-faq-item" data-category="shopping">
+                <summary>Khi mua sắm tôi cần làm gì?</summary>
+                <div class="tax-faq-answer"><p>Từ ngày 1/11/2026, khi mua sắm bạn trả giá đã gồm thuế và đăng ký cách nhận tiền hoàn theo hướng dẫn của cửa hàng. Sau khi hải quan xác nhận hàng lúc bạn rời Nhật, cửa hàng sẽ hoàn thuế vào tài khoản bạn đã đăng ký.</p></div>
+              </details>
+              <details class="tax-faq-item" data-category="shopping">
+                <summary>Có cần giữ hóa đơn không?</summary>
+                <div class="tax-faq-answer"><p>Nên giữ. Theo chế độ mới, điều kiện hoàn thuế được xác nhận bằng dữ liệu mua hàng điện tử gắn với hộ chiếu, nên ở sân bay bạn chỉ cần quét hộ chiếu. Tuy vậy, mã QR trên hóa đơn dùng để đăng ký cách nhận tiền hoàn, cho biết cửa hàng dùng nền tảng hoàn thuế nào, và bạn sẽ cần hóa đơn để đối chiếu số tiền cho đến khi nhận được tiền hoàn.</p></div>
+              </details>
+            </div>
+            <h3 class="tf-h3">Hàng miễn thuế</h3>
+            <div class="tax-faq-list">
+              <details class="tax-faq-item" data-category="goods">
+                <summary>Có được dùng bánh kẹo hay mỹ phẩm đã mua khi còn ở Nhật không?</summary>
+                <div class="tax-faq-answer"><p>Không. Hàng tiêu dùng không còn phải đóng túi niêm phong, nhưng bạn không được ăn hoặc dùng tại Nhật – hãy giữ lại để hải quan kiểm tra khi rời Nhật. Hải quan kiểm tra theo từng lần mua; nếu có món không đạt điều kiện, việc hoàn thuế của cả lần mua đó có thể bị ảnh hưởng, vì vậy hãy thanh toán riêng những món cần dùng ngay.</p></div>
+              </details>
+              <details class="tax-faq-item" data-category="goods">
+                <summary>Phải mang hàng miễn thuế ra khỏi Nhật trong thời hạn nào?</summary>
+                <div class="tax-faq-answer"><p>Trong vòng 90 ngày kể từ ngày mua. Quá thời hạn này, bạn sẽ bị thu lại phần thuế tiêu dùng đã được miễn.</p></div>
+              </details>
+              <details class="tax-faq-item" data-category="goods">
+                <summary>Có thể để hàng miễn thuế trong hành lý ký gửi không?</summary>
+                <div class="tax-faq-answer"><p>Có, nhưng hãy xác nhận điều kiện hoàn thuế tại máy KIOSK của hải quan trước khi ký gửi. Nếu ký gửi trước rồi gặp đèn đỏ, bạn sẽ phải lấy lại hành lý và mở ra kiểm tra.</p></div>
+              </details>
+              <details class="tax-faq-item" data-category="goods">
+                <summary>Có thể gửi hàng miễn thuế về nước không?</summary>
+                <div class="tax-faq-answer"><p>Không. Hình thức gửi riêng (betsuso) đã chấm dứt từ tháng 4/2025 – hàng miễn thuế phải rời Nhật cùng bạn, xách tay hoặc ký gửi.</p></div>
+              </details>
+            </div>
+            <h3 class="tf-h3">Khi rời Nhật</h3>
+            <div class="tax-faq-list">
+              <details class="tax-faq-item" data-category="departure">
+                <summary>Làm thủ tục hoàn thuế khi nào?</summary>
+                <div class="tax-faq-answer"><p>Vào ngày rời Nhật, trước khi làm thủ tục chuyến bay và ký gửi hành lý. Trước tiên hãy xác nhận điều kiện hoàn thuế tại máy KIOSK của hải quan ở sân bay – tại một số sân bay có thể làm trực tuyến bằng Visit Japan Web qua Wi-Fi chỉ định – rồi mới ký gửi hành lý. Hãy đến sân bay sớm.</p></div>
+              </details>
+              <details class="tax-faq-item" data-category="departure">
+                <summary>Sân bay nào làm được thủ tục miễn thuế bằng Visit Japan Web?</summary>
+                <div class="tax-faq-answer"><p>Narita, Haneda, Kansai, Chubu, Fukuoka, New Chitose và Naha. Trước khi qua cửa an ninh, bạn có thể làm thủ tục bằng Visit Japan Web trong khu vực có Wi-Fi chỉ định ở sảnh khởi hành quốc tế.</p></div>
+              </details>
+              <details class="tax-faq-item" data-category="departure">
+                <summary>Nếu nối chuyến từ chuyến bay nội địa thì làm thủ tục ở đâu?</summary>
+                <div class="tax-faq-answer"><p>Bạn phải làm thủ tục hoàn thuế tại sân bay cuối cùng trước khi rời Nhật.</p></div>
+              </details>
+              <details class="tax-faq-item" data-category="departure">
+                <summary>Tôi đã dùng Visit Japan Web, sao còn phải đăng ký với nền tảng hoàn thuế?</summary>
+                <div class="tax-faq-answer"><p>Bạn cần cả hai vì chúng có vai trò khác nhau. Visit Japan Web dùng để hải quan xác nhận, chứng minh bạn thật sự đã mang hàng ra khỏi Nhật. Các nền tảng hoàn thuế (J-TaxRefund, JPrefund, Global Blue, PIE VAT...) là những công ty mà cửa hàng hợp tác để trả tiền lại cho bạn.</p><p>Bạn không cần đăng ký mọi nền tảng, chỉ cần nền tảng của cửa hàng nơi bạn đã mua. Mã QR trên hóa đơn sẽ cho biết đó là nền tảng nào.</p></div>
+              </details>
+            </div>
+            <h3 class="tf-h3">Hoàn tiền</h3>
+            <div class="tax-faq-list">
+              <details class="tax-faq-item" data-category="refund">
+                <summary>Trả bằng thẻ thì có nhận hoàn tiền mặt được không?</summary>
+                <div class="tax-faq-answer"><p>Được – cách nhận tiền hoàn không phụ thuộc vào cách bạn thanh toán, chỉ cần nói với nhân viên khi trả tiền. Nên chọn hoàn về thẻ: được xử lý ngay sau khi xác nhận ở sân bay, và hoàn về đúng thẻ đã thanh toán giúp tránh hao hụt do đổi ngoại tệ. Nếu muốn nhận tiền mặt, hãy dùng quầy ở sân bay hoặc máy Self Tax Refund tại một số sân bay; phí khoảng 1.5%–5%.</p></div>
+              </details>
+              <details class="tax-faq-item" data-category="refund">
+                <summary>Tôi có được hoàn đủ 10% không?</summary>
+                <div class="tax-faq-answer"><p>Không phải lúc nào cũng vậy. Các nền tảng hoàn thuế thu phí khoảng 1.5%–3%, và mỗi cửa hàng tự quyết định chịu phí này hay để khách trả. Ví dụ, Don Quijote và BicCamera đã thông báo sẽ chịu phí, nên nếu hoàn về thẻ tín dụng bạn nhận đủ 10%; nhận tiền mặt ở sân bay sẽ mất thêm phí. Số tiền thực tế vui lòng xem thông báo của cửa hàng.</p></div>
+              </details>
+            </div>
+          </section>
+          <section class="tf-card tf-cta-card">
+            <h2 class="tf-h2">Quản lý các nền tảng hoàn thuế trong ứng dụng</h2>
+            <p class="tf-sub">Quét mã QR trên hóa đơn để thêm nền tảng hoàn thuế và mở trang đăng ký chỉ với một chạm – kèm danh sách mua sắm và coupon.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.junlando.japancoupon" target="_blank" rel="noopener" class="tax-faq-cta tf-app-link" data-source="taxfree_tab">Tải ứng dụng</a>
+          </section>
+        </div>
+      </div>
+
+      <!-- Noscript 區塊 - SEO 優化 -->
+      <noscript>
+        <section>
+          <h2>Danh sách coupon mua sắm Nhật Bản 2026</h2>
+          <ul>
+            <li>Don Quijote: miễn thuế 10% + giảm thêm tới 7%</li>
+            <li>Điện máy BicCamera: miễn thuế 10% + giảm thêm tới 7%</li>
+            <li>Nhà thuốc Matsumoto Kiyoshi: miễn thuế 10% + giảm thêm tới 7%</li>
+            <li>Coupon miễn thuế của Sundrug, Daikoku Drug, AEON MALL, Daimaru và nhiều cửa hàng khác</li>
+          </ul>
+        </section>
+      </noscript>
+      <footer style="max-width: 1200px; margin: 0px 0px 80px 0px; padding: 0 20px; color: #888; font-size: 13px; line-height: 1.6;">
+        <p>
+          Junlando tổng hợp coupon miễn thuế mới nhất cho chuyến du lịch Nhật Bản năm 2026. Xem ưu đãi của các cửa hàng lớn trên khắp Nhật Bản như Don Quijote, BicCamera, Matsumoto Kiyoshi và Daikoku Drug tại Tokyo, Osaka, Fukuoka, Sapporo và nhiều nơi khác. Tiết kiệm thêm nhờ coupon giảm giá bên cạnh ưu đãi miễn thuế 10%.
+        </p>
+        <!-- 語言切換：手機版標題列沒有空間，放頁尾不影響領券流程 -->
+        <p class="lang-links" style="text-align: center; margin-top: 20px; font-size: 14px;">
+          🌐 <a href="/coupon/" hreflang="zh-Hant" lang="zh-Hant" style="color:#D9564A; text-decoration:none;">繁體中文</a> &nbsp;·&nbsp; <a href="/coupon/kr/" hreflang="ko" lang="ko" style="color:#D9564A; text-decoration:none;">한국어</a> &nbsp;·&nbsp; <a href="/coupon/en/" hreflang="en" lang="en" style="color:#D9564A; text-decoration:none;">English</a> &nbsp;·&nbsp; <a href="/coupon/th/" hreflang="th" lang="th" style="color:#D9564A; text-decoration:none;">ไทย</a> &nbsp;·&nbsp; <strong lang="vi" aria-current="page" style="color:#555;">Tiếng Việt</strong>
+        </p>
+        <p style="text-align: center; margin-top: 20px;">
+          <a href="../privacy.html" style="color:#888; text-decoration:underline;">Chính sách quyền riêng tư</a>
+        </p>
+      </footer>
+    </main>
+
+    <aside class="sidebar">
+      <div class="download-box">
+        <h3>Tải ứng dụng</h3>
+        <p>Nhận ưu đãi mọi lúc, mọi nơi – không bỏ lỡ coupon nào!</p>
+        <a href="#" class="app-store-button" id="sidebar-app-store-link" target="_blank">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.junlando.japancoupon" class="google-play-button" id="sidebar-google-play-link" target="_blank">Google Play</a>
+        
+        <div class="qr-code-section">
+          <div class="qr-code-item">
+            <img src="../drawables/ios_qrcode.png" alt="Mã QR tải ứng dụng iOS" />
+            <span class="qr-label">iOS</span>
+          </div>
+          <div class="qr-code-item">
+            <img src="../drawables/android_qrcode.png" alt="Mã QR tải ứng dụng Android" />
+            <span class="qr-label">Android</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <script>
+    // App Store 連結
+    const APP_STORE_URL = 'https://apps.apple.com/app/6449156306';
+    const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.junlando.japancoupon';
+
+    let coupons = [];
+    let filteredCoupons = [];
+    let currentCategory = 'all';
+    let searchQuery = '';
+
+    // 分類名稱對應
+    // 分類名稱對應
+    const categoryNames = {
+      all: 'Tất cả',
+      drugstoreAndDaily: 'Nhà thuốc',
+      electronics: 'Điện máy',
+      departmentStore: 'TTTM',
+      airportDutyFree: 'Sân bay',
+      fashion: 'Thời trang',
+      sports: 'Thể thao',
+      animeAndGoods: 'Anime & đồ chơi',
+      online: 'Trực tuyến'
+    };
+
+    // 動態生成 Category Tabs
+    function generateCategoryTabs() {
+      // 從 coupons 中提取所有唯一的 category 類型
+      const categories = new Set();
+      coupons.forEach(coupon => {
+        if (coupon.type) {
+          categories.add(coupon.type);
+        }
+      });
+
+      // 按照 categoryNames 的順序排序
+      const categoryOrder = Object.keys(categoryNames).filter(key => key !== 'all');
+      const sortedCategories = categoryOrder.filter(category => categories.has(category));
+
+      // 生成 category tabs HTML
+      const categoryFiltersEl = document.getElementById('category-filters');
+      let tabsHTML = '<button class="category-tab active" data-category="all">Tất cả</button>';
+      
+      sortedCategories.forEach(category => {
+        const categoryName = categoryNames[category] || category;
+        tabsHTML += `<button class="category-tab" data-category="${category}">${categoryName}</button>`;
+      });
+
+      categoryFiltersEl.innerHTML = tabsHTML;
+    }
+
+    // 載入優惠券資料
+    async function loadCoupons() {
+      try {
+        const response = await fetch('coupon_vi.json');
+        coupons = await response.json();
+        filteredCoupons = [...coupons];
+        
+        // 動態生成 category tabs
+        generateCategoryTabs();
+        
+        renderCoupons();
+      } catch (error) {
+        console.error('載入優惠券失敗:', error);
+        document.getElementById('coupon-list').innerHTML = `
+          <div class="empty-state">
+            <div class="empty-state-icon">❌</div>
+            <div class="empty-state-text">Đã xảy ra lỗi. Vui lòng thử lại sau.</div>
+          </div>
+        `;
+      }
+    }
+
+    // 處理優惠券點擊
+    function handleCouponClick(coupon) {
+      // 發送 Firebase Analytics 事件
+      if (window.logEvent && window.analytics) {
+        const couponName = coupon.imageName || coupon.title || 'unknown';
+        const eventName = `coupon_${couponName}_click`;
+        try {
+          window.logEvent(window.analytics, eventName, {
+            coupon_title: coupon.title
+          });
+          // 通用事件：用於 Google Ads 轉換追蹤（中文版 coupon_click_tw、韓文版 coupon_click_kr）
+          window.logEvent(window.analytics, 'coupon_click_vi', {
+            coupon_name: couponName,
+            coupon_title: coupon.title
+          });
+        } catch (error) {
+          console.warn('Firebase Analytics 事件發送失敗:', error);
+        }
+      }
+      
+      if (coupon.link) {
+        window.open(coupon.link, '_blank');
+      }
+    }
+
+    // 獲取 coupon_store 中的圖片路徑（根據 imageName）
+    function getCouponStoreImagePath(imageName, isMobile = false) {
+      if (!imageName) return null;
+      
+      // imageName 到 coupon_store 檔名的對應關係
+      // 如果 imageName 和檔名不一致，需要建立映射
+      const storeImageMap = {
+        // 西日本鶴羽（Wants／Wellness／九州鶴羽）跟本店共用同一張店卡底圖
+        'tsuruha_west': 'tsuruha.webp',
+        // 其他大部分 imageName 直接對應到 {imageName}.webp
+      };
+      
+      // 如果有映射，使用映射的檔名；否則使用 {imageName}.webp
+      const storeFileName = storeImageMap[imageName] || `${imageName}.webp`;
+      
+      // 底圖沒有文字，跟中文版共用上一層的 coupon_stores／coupon_stores_mobile
+      const basePath = isMobile ? '../coupon_stores_mobile' : '../coupon_stores';
+      return `${basePath}/${storeFileName}`;
+    }
+
+    // 店卡圖片的 Alt 文字：直接由 coupon_vi.json 組出來，新增店家不用另外補
+    function getCouponAltText(coupon) {
+      return `Coupon ${coupon.title} Nhật Bản 2026 – ${coupon.displayDiscount}`.replace(/"/g, '&quot;');
+    }
+
+    // 店卡底圖載入失敗時把破圖藏起來，文字照常顯示
+    function handleCouponImageError(img) {
+      img.onerror = null;
+      img.style.visibility = 'hidden';
+    }
+
+    // 渲染優惠券列表
+    function renderCoupons() {
+      const listEl = document.getElementById('coupon-list');
+      
+      if (filteredCoupons.length === 0) {
+        listEl.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-state-icon">🔍</div>
+            <div class="empty-state-text">Không tìm thấy coupon</div>
+          </div>
+        `;
+        return;
+      }
+
+      // 檢查是否為手機版
+      const isMobile = window.innerWidth <= 900;
+
+      listEl.innerHTML = filteredCoupons.map((coupon, index) => {
+        // 手機版使用 coupon_stores_mobile，桌面版使用 coupon_stores
+        const imagePath = isMobile
+          ? getCouponStoreImagePath(coupon.imageName, true)
+          : getCouponStoreImagePath(coupon.imageName, false);
+        // 為首屏優先顯示的圖片（donki, sundrug）添加 fetchpriority="high"
+        const isPriorityImage = coupon.imageName === 'donki' || coupon.imageName === 'sundrug';
+        const fetchPriority = isPriorityImage ? 'fetchpriority="high"' : '';
+        // 獲取 SEO 友善的 Alt 文字（現在作為店家 icon 的 alt）
+        const altText = getCouponAltText(coupon);
+        // discountUnit 有「折」和「日圓」兩種完全不同的單位，不能用 100-數字 換算成 % OFF
+        // （例如 aeon_mall/lotte/ohga 是日圓現折金額，不是折扣比例）；
+        // 優先用手動確認過的 displayDiscount/displayDescription（跟原本設計稿文案一致），
+        // 還沒補上的店家才 fallback 用原始欄位組字
+        const discountBadge = `${coupon.discountNumber || ''}${coupon.discountUnit || ''}`;
+        const discountText = coupon.displayDiscount || `${coupon.discount || ''}${coupon.discountNumber || ''}${coupon.discountUnit || ''}`;
+        const descriptionText = coupon.displayDescription || coupon.description || '';
+        // displayTitle 是手動確認過的卡片顯示用店名（可能有 \n 手動換行、或縮短版），沒設定就用原本 title；
+        // 店名裡有括號的話，在括號前面強制換行，讓括號內容整個跑到第二行，不會卡在奇怪的地方斷行
+        const titleText = (coupon.displayTitle || coupon.title).replace(/\s*\(/, '\n(');
+        // 折扣文案字數太長（例如「2000円 OFF」）會換行撐到下面的說明文字，字級縮小一點避免疊在一起
+        const percentClass = discountText.length > 8 ? 'ticket-percent is-long' : 'ticket-percent';
+        // 英文店名比中文長：看最長的一行有幾個字決定字級（不用逐店列名單）
+        const longestLine = Math.max(...titleText.split('\n').map(line => line.length));
+        const titleClass = longestLine > 18 || titleText.length > 30 ? 'ticket-store-name is-very-long'
+          : titleText.includes('\n') ? 'ticket-store-name is-two-line'
+          : 'ticket-store-name';
+        // 卡片文字（店名、折扣、說明）改為真實 HTML 文字疊在底圖上，讓 Google 讀得到內容；
+        // 三個文字框的位置/字級都是照 Canva 原始設計稿座標換算（見上方 CSS 註解）
+        return `
+          <div class="coupon-card" data-coupon-index="${index}">
+            <img src="${imagePath}" alt="${altText}" class="ticket-bg-image" width="476" height="267" ${fetchPriority} onerror="handleCouponImageError(this)" />
+            <div class="ticket-text">
+              <div class="${titleClass}">${titleText}</div>
+              ${discountBadge ? `<div class="${percentClass}">${discountText}</div>` : ''}
+              <div class="ticket-desc">${descriptionText}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // 添加點擊事件
+      listEl.querySelectorAll('.coupon-card').forEach((card, index) => {
+        card.addEventListener('click', () => {
+          handleCouponClick(filteredCoupons[index]);
+        });
+      });
+      fitTicketText(listEl);
+      // 上面量的時候英文字體（Barlow Condensed）可能還沒載完、用的是比較寬的替代字體，載完後再量一次
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => fitTicketText(listEl));
+      }
+    }
+
+    // 店名或說明比較長的卡片，文字會往下碰到底圖的虛線（約在卡片高度 90% 的位置）：
+    // 逐張檢查，超出的才把店名和說明一起等比例縮小，最多縮到 78%
+    function fitTicketText(root) {
+      root.querySelectorAll('.coupon-card').forEach(card => {
+        const box = card.querySelector('.ticket-text');
+        const name = card.querySelector('.ticket-store-name');
+        if (!box || !name) return;
+        card.style.removeProperty('--fit');
+        const cardRect = card.getBoundingClientRect();
+        if (!cardRect.height) return;
+        const tooBig = () => box.getBoundingClientRect().bottom - cardRect.top > cardRect.height * 0.875
+          || name.scrollHeight > name.clientHeight + 1;
+        for (let fit = 0.97; tooBig() && fit >= 0.78; fit -= 0.03) {
+          card.style.setProperty('--fit', fit.toFixed(2));
+        }
+      });
+    }
+    // 任何字體晚一點才載入完成時字寬會變，重新檢查一次
+    if (document.fonts && document.fonts.addEventListener) {
+      document.fonts.addEventListener('loadingdone', () => {
+        const listEl = document.getElementById('coupon-list');
+        if (listEl) fitTicketText(listEl);
+      });
+    }
+
+    // 篩選優惠券
+    function filterCoupons() {
+      filteredCoupons = coupons.filter(coupon => {
+        if (currentCategory !== 'all' && coupon.type !== currentCategory) {
+          return false;
+        }
+        
+        if (searchQuery) {
+          const query = searchQuery.toLowerCase();
+          return coupon.title.toLowerCase().includes(query) ||
+                 coupon.description.toLowerCase().includes(query);
+        }
+        
+        return true;
+      });
+      
+      renderCoupons();
+    }
+
+    // 分類按鈕點擊（使用事件委托，支援動態生成的元素）
+    document.getElementById('category-filters').addEventListener('click', (e) => {
+      if (e.target.classList.contains('category-tab')) {
+        document.querySelectorAll('.category-tab').forEach(btn => {
+          btn.classList.remove('active');
+        });
+        e.target.classList.add('active');
+        
+        currentCategory = e.target.dataset.category;
+        filterCoupons();
+      }
+    });
+
+    // 搜尋輸入
+    document.getElementById('search-input').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      filterCoupons();
+    });
+
+    // ================================
+    // 地圖相關功能
+    // ================================
+    let storeMap = null;
+    let storeMarkers = [];
+    let userMarker = null;
+    let allMarkersData = []; // 所有商家標記數據
+    const TOKYO_CENTER = [35.6762, 139.6503]; // 東京默認位置
+
+    // Tab 切換
+    // 畫面切換：coupons / taxfree 是上方分頁，map 由右下角懸浮按鈕開啟
+    const VIEW_CONTENT = { coupons: 'coupon-content', taxfree: 'taxfree-content', map: 'map-content' };
+    let currentView = 'coupons';
+    let viewBeforeMap = 'coupons';
+
+    function showView(view, source) {
+      if (!VIEW_CONTENT[view]) view = 'coupons';
+      if (view === 'map' && currentView !== 'map') viewBeforeMap = currentView;
+      currentView = view;
+      Object.entries(VIEW_CONTENT).forEach(([name, id]) => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('hidden', name !== view);
+      });
+      document.querySelectorAll('.nav-tab').forEach(t => t.classList.toggle('active', t.dataset.tab === view));
+
+      const fab = document.getElementById('map-fab');
+      if (fab) {
+        const onMap = view === 'map';
+        fab.classList.toggle('on-map', onMap);
+        document.getElementById('map-fab-icon-map').style.display = onMap ? 'none' : '';
+        document.getElementById('map-fab-icon-close').style.display = onMap ? '' : 'none';
+        document.getElementById('map-fab-label').textContent = onMap ? 'Quay lại' : 'Bản đồ';
+        fab.setAttribute('aria-label', onMap ? 'Quay lại trang coupon' : 'Bản đồ cửa hàng gần bạn');
+      }
+
+      // 網址 hash 讓「退稅新制」可以直接分享 / 從其他頁面連進來
+      const hash = view === 'taxfree' ? '#tax-free' : '';
+      if (location.hash !== hash) history.replaceState(null, '', location.pathname + location.search + hash);
+
+      if (source && window.logEvent && window.analytics) {
+        try {
+          window.logEvent(window.analytics, `tab_${view}_click`, { tab_name: view, source: source });
+        } catch (error) {
+          console.warn('Firebase Analytics 事件發送失敗:', error);
+        }
+      }
+
+      if (view === 'map') {
+        // 確保元素可見後再初始化地圖
+        setTimeout(() => { initMap(); }, 100);
+      }
+    }
+
+    function initTabs() {
+      document.querySelectorAll('.nav-tab').forEach(tab => {
+        tab.addEventListener('click', () => showView(tab.dataset.tab, 'nav'));
+      });
+
+      const fab = document.getElementById('map-fab');
+      if (fab) {
+        fab.addEventListener('click', () => {
+          showView(currentView === 'map' ? viewBeforeMap : 'map', 'fab');
+          window.scrollTo({ top: 0 });
+        });
+      }
+
+      const moreLink = document.getElementById('tax-faq-more-link');
+      if (moreLink) {
+        moreLink.addEventListener('click', (e) => {
+          e.preventDefault();
+          showView('taxfree', 'faq_more');
+          window.scrollTo({ top: 0 });
+        });
+      }
+
+      if (location.hash === '#tax-free') showView('taxfree');
+    }
+
+    // 獲取用戶位置
+    function getUserLocation() {
+      return new Promise((resolve) => {
+        if (!navigator.geolocation) {
+          resolve(TOKYO_CENTER);
+          return;
+        }
+
+        navigator.geolocation.getCurrentPosition(
+          (position) => {
+            resolve([position.coords.latitude, position.coords.longitude]);
+          },
+          (error) => {
+            console.log('無法獲取位置:', error);
+            resolve(TOKYO_CENTER);
+          },
+          { timeout: 5000 }
+        );
+      });
+    }
+
+    // 地圖品牌：key 是 markers.json 的 brand（跟優惠券的 imageName 不同），icon 在 ../store_icons/
+    const MAP_BRANDS = {
+      'matsumoto': { icon: 'matsu.png', name: 'Matsumoto Kiyoshi' },
+      'donki': { icon: 'donki.jpeg', name: 'Don Quijote' },
+      'biccamera': { icon: 'big_camera.png', name: 'BicCamera' },
+      'sundrug': { icon: 'sundrug.jpeg', name: 'Sundrug' },
+      'daikoku': { icon: 'daikoku.jpg', name: 'Daikoku Drug' },
+      'sapporo': { icon: 'sapporo.jpeg', name: 'Sapporo Drug Store' },
+      'sugi': { icon: 'sugi.png', name: 'Nhà thuốc SUGI' },
+      'tsuruha': { icon: 'tsuruha.png', name: 'Nhà thuốc Tsuruha' },
+      'cocokarafine': { icon: 'cocokarafine.png', name: 'COCOKARA FINE' },
+      'kokumin': { icon: 'kokumin.jpg', name: 'Nhà thuốc KoKuMiN' },
+      'cosmos': { icon: 'cosmos.png', name: 'Nhà thuốc COSMOS' },
+      'cosmetics': { icon: 'cosmetics.png', name: 'COSMETICS AND MEDICAL' },
+      'ohga': { icon: 'ohga.png', name: 'Nhà thuốc Ohga' },
+      'new': { icon: 'new1.jpg', name: 'Nhà thuốc Shinseido' },
+      'edion': { icon: 'edion.png', name: 'EDION' },
+      'yamada': { icon: 'yamada.png', name: 'YAMADA DENKI' },
+      'laox': { icon: 'laox.png', name: 'Laox' },
+      'aoyama': { icon: 'aoyama.png', name: 'Yofuku no Aoyama' },
+      'aoki': { icon: 'aoki.png', name: 'AOKI' },
+      'orihica': { icon: 'orihica.png', name: 'ORIHICA' },
+      'paris': { icon: 'paris.jpeg', name: 'Paris Miki' },
+      'briefing': { icon: 'briefing.png', name: 'BRIEFING' },
+      'alphen_tokyo': { icon: 'alphen_tokyo.png', name: 'Alpen Group' },
+      'victoria': { icon: 'victoria.png', name: 'Victoria' },
+      'victoria-golf': { icon: 'victoriagolf.png', name: 'Victoria Golf' },
+      'l-breath': { icon: 'lbreath.jpg', name: 'L-Breath' },
+      'snowpeak': { icon: 'snowpeak.png', name: 'snow peak' },
+      'jungle': { icon: 'jungle.png', name: 'JUNGLE' },
+      'aeon': { icon: 'aeon.png', name: 'AEON' },
+      'daimaru': { icon: 'daimaru.png', name: 'Daimaru' },
+      'matsuzakaya': { icon: 'matsuzakaya.png', name: 'Matsuzakaya' },
+      'sogo': { icon: 'west.png', name: 'SEIBU / SOGO' },
+      'keio': { icon: 'keio.png', name: 'Trung tâm thương mại Keio' },
+      'tobu': { icon: 'tobu.png', name: 'Trung tâm thương mại Tobu' },
+      'odakyu': { icon: 'odakyu.jpg', name: 'Trung tâm thương mại Odakyu' },
+      'takeya': { icon: 'takeya.png', name: 'Takeya' },
+      'lotte': { icon: 'lotte.jpeg', name: 'Lotte Duty Free' },
+      'duty_free': { icon: 'duty_free.png', name: 'JAPAN DUTY FREE' },
+      'ana': { icon: 'ana.png', name: 'ANA DUTY FREE SHOP' },
+      'fasola': { icon: 'fasola.png', name: 'Fa-So-La DUTY FREE' }
+    };
+
+    function getBrandIconPath(brand) {
+      const fileName = MAP_BRANDS[brand] ? MAP_BRANDS[brand].icon : 'icon.png';
+      return `../store_icons/${fileName}`;
+    }
+
+    // 初始化地圖
+    async function initMap() {
+      if (storeMap) {
+        return; // 地圖已初始化
+      }
+
+      const mapEl = document.getElementById('store-map');
+      const statusEl = document.getElementById('map-status-text');
+
+      if (!mapEl || !statusEl) {
+        console.warn('地圖元素或狀態元素不存在');
+        return;
+      }
+
+      statusEl.textContent = 'Đang tải bản đồ...';
+
+      // 獲取用戶位置
+      const userLocation = await getUserLocation();
+
+      // 初始化地圖
+      storeMap = L.map('store-map').setView(userLocation, 15);
+
+      // 添加地圖圖層
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '© OpenStreetMap contributors',
+        maxZoom: 18,
+      }).addTo(storeMap);
+
+      // 添加用戶位置標記
+      const userIcon = L.divIcon({
+        className: 'user-location-marker',
+        html: '<div style="width: 20px; height: 20px; background: #4285f4; border: 3px solid white; border-radius: 50%; box-shadow: 0 2px 4px rgba(0,0,0,0.3);"></div>',
+        iconSize: [20, 20],
+        iconAnchor: [10, 10]
+      });
+
+      userMarker = L.marker(userLocation, { icon: userIcon })
+        .addTo(storeMap)
+        .bindPopup('Bạn đang ở đây');
+
+      // 載入所有商家數據
+      await loadAllMarkersData();
+
+      // 載入當前視野範圍內的商家標記
+      await refreshMapMarkers();
+
+      // 監聽地圖移動和縮放事件（使用防抖，避免頻繁刷新）
+      // 注意：暫時不自動刷新，只提供手動刷新按鈕，避免卡頓
+      // 如果需要自動刷新，可以取消下面的註釋
+      /*
+      storeMap.on('moveend', () => {
+        if (window.isRefreshingMarkers) return;
+        if (mapMoveTimeout) {
+          clearTimeout(mapMoveTimeout);
+        }
+        mapMoveTimeout = setTimeout(() => {
+          if (!window.isRefreshingMarkers) {
+            refreshMapMarkers();
+          }
+        }, 1000); // 防抖，1秒後才刷新
+      });
+
+      storeMap.on('zoomend', () => {
+        if (window.isRefreshingMarkers) return;
+        if (mapMoveTimeout) {
+          clearTimeout(mapMoveTimeout);
+        }
+        mapMoveTimeout = setTimeout(() => {
+          if (!window.isRefreshingMarkers) {
+            refreshMapMarkers();
+          }
+        }, 1000);
+      });
+      */
+    }
+
+    // 載入所有商家數據（只載入一次）
+    async function loadAllMarkersData() {
+      if (allMarkersData && allMarkersData.length > 0) {
+        return; // 已經載入過
+      }
+
+      try {
+        const response = await fetch('../markers.json');
+        allMarkersData = await response.json();
+      } catch (error) {
+        console.error('載入商家數據失敗:', error);
+        const statusEl = document.getElementById('map-status-text');
+        if (statusEl) {
+          statusEl.textContent = 'Không tải được danh sách cửa hàng. Vui lòng thử lại sau.';
+        }
+      }
+    }
+
+    // 刷新地圖標記（只顯示當前視野範圍內的）
+    async function refreshMapMarkers() {
+      if (!storeMap || allMarkersData.length === 0) {
+        return;
+      }
+
+      // 防止重複刷新
+      if (window.isRefreshingMarkers) {
+        return;
+      }
+      window.isRefreshingMarkers = true;
+
+      const statusEl = document.getElementById('map-status-text');
+      if (statusEl) {
+        statusEl.textContent = 'Đang tải cửa hàng...';
+      }
+
+      // 清除現有標記（批量移除，提高性能）
+      if (storeMarkers.length > 0) {
+        // 分批移除，避免一次性移除太多導致卡頓
+        const removeBatchSize = 100;
+        for (let i = 0; i < storeMarkers.length; i += removeBatchSize) {
+          const batch = storeMarkers.slice(i, i + removeBatchSize);
+          batch.forEach(marker => {
+            storeMap.removeLayer(marker);
+          });
+          // 讓瀏覽器有時間處理
+          if (i + removeBatchSize < storeMarkers.length) {
+            await new Promise(resolve => setTimeout(resolve, 0));
+          }
+        }
+        storeMarkers = [];
+      }
+
+      // 獲取當前地圖視野範圍
+      const bounds = storeMap.getBounds();
+      const north = bounds.getNorth();
+      const south = bounds.getSouth();
+      const east = bounds.getEast();
+      const west = bounds.getWest();
+
+      // 過濾出視野範圍內的markers（使用更高效的過濾）
+      const visibleMarkers = [];
+      // 限制處理數量，避免卡頓
+      const maxCheck = Math.min(allMarkersData.length, 10000);
+      for (let i = 0; i < maxCheck; i++) {
+        const markerData = allMarkersData[i];
+        if (markerData.lat >= south && 
+            markerData.lat <= north && 
+            markerData.lng >= west && 
+            markerData.lng <= east) {
+          visibleMarkers.push(markerData);
+        }
+        // 限制最多顯示300個，避免過多標記導致卡頓
+        if (visibleMarkers.length >= 300) {
+          break;
+        }
+      }
+
+      // 批量添加標記（分批處理，避免阻塞UI）
+      const batchSize = 30;
+      for (let i = 0; i < visibleMarkers.length; i += batchSize) {
+        const batch = visibleMarkers.slice(i, i + batchSize);
+        
+        batch.forEach(markerData => {
+          try {
+            const iconPath = getBrandIconPath(markerData.brand);
+            
+            const customIcon = L.icon({
+              iconUrl: iconPath,
+              iconSize: [40, 40],
+              iconAnchor: [20, 40],
+              popupAnchor: [0, -40]
+            });
+
+            const marker = L.marker([markerData.lat, markerData.lng], {
+              icon: customIcon
+            })
+              .addTo(storeMap)
+              .bindPopup(`
+                <div style="min-width: 200px;">
+                  <strong>${MAP_BRANDS[markerData.brand] ? MAP_BRANDS[markerData.brand].name : markerData.display_name}</strong><br>
+                  <small>${markerData.display_name}${markerData.addr ? '<br>' + markerData.addr : ''}</small>
+                </div>
+              `);
+
+            storeMarkers.push(marker);
+          } catch (e) {
+            console.warn('添加標記失敗:', markerData, e);
+          }
+        });
+
+        // 每批之間暫停，讓瀏覽器有時間渲染
+        if (i + batchSize < visibleMarkers.length) {
+          await new Promise(resolve => setTimeout(resolve, 20));
+        }
+      }
+
+      if (statusEl) {
+        const totalText = visibleMarkers.length >= 300 ? '300+' : visibleMarkers.length.toString();
+        statusEl.textContent = `${totalText} cửa hàng trong khu vực này (tổng cộng ${allMarkersData.length})`;
+      }
+
+      window.isRefreshingMarkers = false;
+    }
+
+    // 全局刷新函數（供按鈕調用）
+    window.refreshMapMarkers = refreshMapMarkers;
+
+    // 初始化免稅 QA：展開事件（沿用 App 的 tax_free_faq_expand）、App 下載按鈕依裝置換連結
+    function initTaxFreeFaq() {
+      document.querySelectorAll('.tax-faq-item').forEach((item) => {
+        item.addEventListener('toggle', () => {
+          if (!item.open || !(window.logEvent && window.analytics)) return;
+          try {
+            window.logEvent(window.analytics, 'tax_free_faq_expand', {
+              category: item.dataset.category,
+              question: item.querySelector('summary').textContent.trim()
+            });
+          } catch (error) {
+            console.warn('Firebase Analytics 事件發送失敗:', error);
+          }
+        });
+      });
+      const log = (name, params) => {
+        if (!(window.logEvent && window.analytics)) return;
+        try {
+          window.logEvent(window.analytics, name, params);
+        } catch (error) {
+          console.warn('Firebase Analytics 事件發送失敗:', error);
+        }
+      };
+      const storeUrl = detectDevice() === 'ios' ? APP_STORE_URL : GOOGLE_PLAY_URL;
+      document.querySelectorAll('#tax-faq-app-link, .tf-app-link').forEach((appLink) => {
+        appLink.href = storeUrl;
+        appLink.addEventListener('click', () => {
+          log('tax_free_faq_app_click', { destination: appLink.href, source: appLink.dataset.source || 'coupon_faq' });
+        });
+      });
+      document.querySelectorAll('.tf-platform').forEach((link) => {
+        link.addEventListener('click', () => log('tax_free_platform_open', { platform: link.dataset.platform, source: 'web' }));
+      });
+      const vjw = document.getElementById('tf-vjw-link');
+      if (vjw) vjw.addEventListener('click', () => log('tax_free_vjw_click', { source: 'web' }));
+    }
+
+    // 初始化下載按鈕事件追蹤
+    function initDownloadButtonTracking() {
+      // 側邊欄 App Store 按鈕
+      const sidebarAppStoreLink = document.getElementById('sidebar-app-store-link');
+      if (sidebarAppStoreLink) {
+        sidebarAppStoreLink.addEventListener('click', () => {
+          if (window.logEvent && window.analytics) {
+            try {
+              window.logEvent(window.analytics, 'download_app_store_click', {
+                source: 'sidebar'
+              });
+            } catch (error) {
+              console.warn('Firebase Analytics 事件發送失敗:', error);
+            }
+          }
+        });
+      }
+
+      // 側邊欄 Google Play 按鈕
+      const sidebarGooglePlayLink = document.getElementById('sidebar-google-play-link');
+      if (sidebarGooglePlayLink) {
+        sidebarGooglePlayLink.addEventListener('click', () => {
+          if (window.logEvent && window.analytics) {
+            try {
+              window.logEvent(window.analytics, 'download_google_play_click', {
+                source: 'sidebar'
+              });
+            } catch (error) {
+              console.warn('Firebase Analytics 事件發送失敗:', error);
+            }
+          }
+        });
+      }
+
+      // 桌面版 Header 下載按鈕
+      const desktopAppStoreLink = document.getElementById('desktop-app-store-link');
+      if (desktopAppStoreLink) {
+        desktopAppStoreLink.addEventListener('click', () => {
+          if (window.logEvent && window.analytics) {
+            try {
+              window.logEvent(window.analytics, 'download_app_store_click', {
+                source: 'desktop_header'
+              });
+            } catch (error) {
+              console.warn('Firebase Analytics 事件發送失敗:', error);
+            }
+          }
+        });
+      }
+
+      const desktopGooglePlayLink = document.getElementById('desktop-google-play-link');
+      if (desktopGooglePlayLink) {
+        desktopGooglePlayLink.addEventListener('click', () => {
+          if (window.logEvent && window.analytics) {
+            try {
+              window.logEvent(window.analytics, 'download_google_play_click', {
+                source: 'desktop_header'
+              });
+            } catch (error) {
+              console.warn('Firebase Analytics 事件發送失敗:', error);
+            }
+          }
+        });
+      }
+
+      // Bottom Info 區塊下載按鈕（手機版）
+      const bottomAppStoreLink = document.getElementById('bottom-app-store-link');
+      if (bottomAppStoreLink) {
+        bottomAppStoreLink.addEventListener('click', () => {
+          if (window.logEvent && window.analytics) {
+            try {
+              window.logEvent(window.analytics, 'download_app_store_click', {
+                source: 'bottom_info'
+              });
+            } catch (error) {
+              console.warn('Firebase Analytics 事件發送失敗:', error);
+            }
+          }
+        });
+      }
+
+      const bottomGooglePlayLink = document.getElementById('bottom-google-play-link');
+      if (bottomGooglePlayLink) {
+        bottomGooglePlayLink.addEventListener('click', () => {
+          if (window.logEvent && window.analytics) {
+            try {
+              window.logEvent(window.analytics, 'download_google_play_click', {
+                source: 'bottom_info'
+              });
+            } catch (error) {
+              console.warn('Firebase Analytics 事件發送失敗:', error);
+            }
+          }
+        });
+      }
+
+      // 移動端 header 中的下載按鈕
+      const mobileDownloadButtons = document.querySelectorAll('.mobile-download-btn');
+      mobileDownloadButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          if (window.logEvent && window.analytics) {
+            const href = btn.getAttribute('href') || '';
+            try {
+              if (href.includes('apps.apple.com')) {
+                window.logEvent(window.analytics, 'download_app_store_click', {
+                  source: 'mobile_header'
+                });
+              } else if (href.includes('play.google.com')) {
+                window.logEvent(window.analytics, 'download_google_play_click', {
+                  source: 'mobile_header'
+                });
+              }
+            } catch (error) {
+              console.warn('Firebase Analytics 事件發送失敗:', error);
+            }
+          }
+        });
+      });
+    }
+
+    // 初始化 Header 下載按鈕連結
+    function initHeaderDownloadButton() {
+      const headerDownloadLink = document.getElementById('header-download-link');
+      const downloadImage = document.getElementById('mobile-download-image');
+      if (!headerDownloadLink || !downloadImage) {
+        return;
+      }
+
+      const device = detectDevice();
+
+      // 根據設備類型設置連結和圖片
+      if (device === 'ios') {
+        headerDownloadLink.href = APP_STORE_URL;
+        downloadImage.src = '/app_store_download.png';
+        downloadImage.alt = 'Tải trên App Store';
+      } else if (device === 'android') {
+        headerDownloadLink.href = GOOGLE_PLAY_URL;
+        downloadImage.src = '/google_play_downnload.png';
+        downloadImage.alt = 'Tải trên Google Play';
+      } else {
+        // 電腦版或其他設備，默認跳轉到 iOS App Store
+        headerDownloadLink.href = APP_STORE_URL;
+        downloadImage.src = '/app_store_download.png';
+        downloadImage.alt = 'Tải trên App Store';
+      }
+
+      // 添加點擊追蹤
+      headerDownloadLink.addEventListener('click', () => {
+        if (window.logEvent && window.analytics) {
+          try {
+            const eventName = device === 'ios' ? 'download_app_store_click' : 
+                             device === 'android' ? 'download_google_play_click' : 
+                             'download_app_store_click';
+            window.logEvent(window.analytics, eventName, {
+              source: 'header_download_button',
+              device: device
+            });
+          } catch (error) {
+            console.warn('Firebase Analytics 事件發送失敗:', error);
+          }
+        }
+      });
+    }
+
+
+    // 初始化
+    document.addEventListener('DOMContentLoaded', () => {
+      const appStoreLink = document.getElementById('sidebar-app-store-link');
+      if (appStoreLink) {
+        appStoreLink.href = APP_STORE_URL;
+      }
+      loadCoupons();
+      initTabs();
+      initMobileDownloadBanner();
+      initDownloadButtonTracking();
+      initHeaderDownloadButton();
+      initTaxFreeFaq();
+    });
+
+    // 检测设备类型并初始化移动端下载横幅
+    function detectDevice() {
+      const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+      
+      // 检测 iOS
+      if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+        return 'ios';
+      }
+      
+      // 检测 Android
+      if (/android/i.test(userAgent)) {
+        return 'android';
+      }
+      
+      return 'unknown';
+    }
+
+    function initMobileDownloadBanner() {
+      // 只在移动设备上显示
+      if (window.innerWidth > 900) {
+        return;
+      }
+
+      const device = detectDevice();
+      const banner = document.getElementById('mobile-download-banner');
+      const downloadButton = document.getElementById('mobile-download-button');
+      
+      if (!banner || !downloadButton) {
+        return;
+      }
+
+      // 根据设备类型设置下载链接
+      if (device === 'ios') {
+        downloadButton.href = APP_STORE_URL;
+      } else if (device === 'android') {
+        downloadButton.href = GOOGLE_PLAY_URL;
+      } else {
+        // 未知设备，默认跳转到 App Store
+        downloadButton.href = APP_STORE_URL;
+      }
+
+      // 确保初始状态
+      banner.classList.remove('show', 'hide');
+      
+      // 使用 requestAnimationFrame 确保动画能正确触发
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          banner.classList.add('show');
+          document.body.classList.add('has-download-banner');
+        });
+      });
+
+      // banner 永久显示，不会自动隐藏
+    }
+  </script>
+
+  <!-- 移动端下载横幅 -->
+
+  <!-- 懸浮地圖按鈕：在地圖畫面時變成「返回」，回到開地圖前的分頁 -->
+  <button class="map-fab" id="map-fab" type="button" aria-label="Bản đồ cửa hàng gần bạn">
+    <svg id="map-fab-icon-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+    <svg id="map-fab-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" style="display:none"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    <span id="map-fab-label">Bản đồ</span>
+  </button>
+  <div id="mobile-download-banner" class="mobile-download-banner">
+    <div class="banner-content">
+      <div class="banner-text">
+        Nhận ưu đãi mọi lúc, mọi nơi với ứng dụng!
+      </div>
+      <a id="mobile-download-button" href="#" target="_blank" rel="noopener noreferrer" class="banner-button">
+        Tải ứng dụng
+      </a>
+    </div>
+  </div>
+</body>
+</html>
