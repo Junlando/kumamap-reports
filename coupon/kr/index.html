@@ -682,6 +682,16 @@
       min-height: 170px; /* 預留一張卡片的高度（300px 寬度對應約 168.5px 高度），避免內容載入時跳動 */
     }
 
+    /* 4 欄需要 1260px（300*4+20*3），視窗放不下時左右兩側的卡片會被切掉、最左欄還滑不到，
+       所以 901-1279px 改成放得下幾欄就排幾欄 */
+    @media (min-width: 901px) and (max-width: 1279px) {
+      .coupon-list {
+        grid-template-columns: repeat(auto-fill, 300px);
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+    }
+
     .coupon-card {
       width: 300px; /* 從 241px 改為 270px */
       height: auto; /* 從 135px 改為 150px */
