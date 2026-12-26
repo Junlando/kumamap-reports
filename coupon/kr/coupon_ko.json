@@ -258,6 +258,21 @@
     "displayDescription": "(실물 쿠폰으로 교환 필요, 자세한 내용은 쿠폰 참고)"
   },
   {
+    "id": 19,
+    "title": "Takeya (다케야)",
+    "description": "일정 금액 이상 구매 시 면세 10% + 최대 12% 추가 할인 가능 (최대 할인은 일본 외 국가에서 발행된 JCB 카드에 한함)",
+    "discount": "최대 혜택",
+    "discountNumber": 22,
+    "discountUnit": "할인",
+    "imageName": "takeya",
+    "imageURL": "takeya-ko.jpg",
+    "type": "departmentStore",
+    "deadline": 1809053755,
+    "link": "https://junlando.com/coupon/kr/takeya",
+    "displayDiscount": "22% OFF",
+    "displayDescription": "면세 10% + 최대 12% 추가 할인 (해외 발행 JCB 카드)"
+  },
+  {
     "id": 20,
     "title": "YAMADA LABI (야마다 덴키)",
     "description": "일정 금액 이상 구매 시 면세 10%, 최대 93% 할인 가능 (신용카드만)",
