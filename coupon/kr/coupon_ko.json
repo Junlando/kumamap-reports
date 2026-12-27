@@ -2,7 +2,7 @@
   {
     "id": 2,
     "title": "Don Quijote (돈키호테)",
-    "description": "일정 금액 이상 구매 시 면세 10%, 최대 93% 할인 가능",
+    "description": "일정 금액 이상 구매 시 면세 10% + 최대 7% 추가 할인 가능",
     "discount": "최대 혜택",
     "discountNumber": 17,
     "discountUnit": "할인",
@@ -18,7 +18,7 @@
   {
     "id": 1,
     "title": "BicCamera (빅카메라)",
-    "description": "일정 금액 이상 구매 시 면세 10%, 최대 93% 할인 가능",
+    "description": "일정 금액 이상 구매 시 면세 10% + 최대 7% 추가 할인 가능",
     "discount": "최대 혜택",
     "discountNumber": 17,
     "discountUnit": "할인",
@@ -49,7 +49,7 @@
   {
     "id": 10,
     "title": "마츠모토 키요시",
-    "description": "면세 10%, 최대 93% 할인 가능",
+    "description": "면세 10% + 최대 7% 추가 할인 가능",
     "discount": "최대 혜택",
     "discountNumber": 17,
     "discountUnit": "할인",
@@ -64,7 +64,7 @@
   {
     "id": 4,
     "title": "삿포로 드럭스토어",
-    "description": "5,000엔 이상 구매 시 면세 10% + 5% 할인, 38,888엔 이상 시 다시 93% 할인",
+    "description": "5,000엔 이상 구매 시 면세 10% + 5% 할인, 38,888엔 이상 구매 시 면세 10% + 7% 할인",
     "discount": "최대 혜택",
     "discountNumber": 17,
     "discountUnit": "할인",
@@ -109,7 +109,7 @@
   {
     "id": 17,
     "title": "코스모스 약국",
-    "description": "1만 엔 이상 구매 시 면세 10%, 최대 91% 할인 가능 (5개 점포에 한함, 하루 1회 사용 제한, 쿠폰 참조)",
+    "description": "1만 엔 이상 구매 시 면세 10% + 최대 9% 추가 할인 가능 (4개 점포에 한함, 하루 1회 사용 제한, 쿠폰 참조)",
     "discount": "최대 혜택",
     "discountNumber": 19,
     "discountUnit": "할인",
@@ -119,7 +119,7 @@
     "deadline": 1830268799,
     "link": "https://junlando.com/coupon/kr/cosmos",
     "displayDiscount": "19% OFF",
-    "displayDescription": "면세 10% + 최대 9% 추가 할인 (5개 지점 한정, 1일 1회 사용 가능)"
+    "displayDescription": "면세 10% + 최대 9% 추가 할인 (4개 지점 한정, 1일 1회 사용 가능)"
   },
   {
     "id": 18,
@@ -275,7 +275,7 @@
   {
     "id": 20,
     "title": "YAMADA LABI (야마다 덴키)",
-    "description": "일정 금액 이상 구매 시 면세 10%, 최대 93% 할인 가능 (신용카드만)",
+    "description": "일정 금액 이상 구매 시 면세 10% + 최대 7% 추가 할인 가능 (신용카드만)",
     "discount": "최대 혜택 가능",
     "discountNumber": 17,
     "discountUnit": "할인",
